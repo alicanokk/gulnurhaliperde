@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gülnur Halı & Perde — Demetevler, Ankara</title>
+<meta name="description" content="Halıyı almadan önce kendi evinizde, gerçek ölçüsünde görün. Gülnur Halı & Perde, İvedik Cad. 151/A Demetevler.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stil.css">
+<script type="module" src="vendor/model-viewer.min.js"></script>
+</head>
+<body class="perde-acik-degil">
+
+<!-- Giriş perdesi (Three.js) -->
+<div id="perde" aria-label="Giriş perdesi, açmak için dokunun" role="button" tabindex="0">
+  <div id="perde-yazi">
+    <span class="perde-marka">GÜLNUR</span>
+    <span class="perde-alt">Halı &amp; Perde · Demetevler</span>
+    <span class="perde-ipucu">Açmak için dokunun</span>
+  </div>
+</div>
+
+<header class="ust">
+  <a class="logo" href="#">GÜLNUR <small>Halı &amp; Perde</small></a>
+  <nav>
+    <a href="#hali">Halı</a>
+    <a href="#olcu">Ölçü rehberi</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+  <a class="wa-ust" href="https://wa.me/905415702938" target="_blank" rel="noopener">WhatsApp</a>
+</header>
+
+<main>
+  <section class="giris">
+    <p class="ust-baslik">Almadan önce evinde gör</p>
+    <h1>Halıyı kendi zemininde,<br>gerçek ölçüsünde dene.</h1>
+    <p class="giris-alt">Telefonunla kamerayı aç, halıyı salonuna koy, etrafında dolaş. Beğendiğin ölçüyü WhatsApp'tan bize yaz.</p>
+  </section>
+
+  <section id="hali" class="urun">
+    <div class="sahne">
+      <model-viewer id="mv"
+        alt="Çerçeve desenli lacivert-beyaz halı, 3D model"
+        ar ar-modes="scene-viewer webxr quick-look" ar-placement="floor" ar-scale="fixed"
+        camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1500" rotation-per-second="12deg"
+        camera-orbit="25deg 60deg 82%" field-of-view="28deg" min-camera-orbit="auto 10deg auto" max-camera-orbit="auto 88deg auto"
+        shadow-intensity="1.1" shadow-softness="0.8" exposure="1.05" environment-image="neutral"
+        interaction-prompt="auto" loading="eager">
+        <button slot="ar-button" class="ar-dugme">Evinde gör</button>
+        <div slot="progress-bar" class="yukleniyor"><span></span></div>
+      </model-viewer>
+      <p class="sahne-ipucu">Sürükle: döndür · İki parmak / tekerlek: yaklaş</p>
+    </div>
+
+    <aside class="kart">
+      <div class="halilar" id="halilar" aria-label="Halı seç"></div>
+      <p class="kart-ust" id="k-marka">Gülnur seçkisi</p>
+      <h2 id="k-ad">—</h2>
+      <p id="k-aciklama" class="kart-metin"></p>
+      <p class="etiket">Ölçü</p>
+      <div class="olculer" id="olculer" role="radiogroup" aria-label="Halı ölçüsü"></div>
+      <p class="gercek" id="gercek">—</p>
+      <div class="dugmeler">
+        <button class="ana" id="ar-ac">Evinde gör (AR)</button>
+        <a class="ikincil" id="wa-sor" target="_blank" rel="noopener" href="#">WhatsApp'tan sor</a>
+      </div>
+      <div class="qr" id="qr-kutu" hidden>
+        <div id="qr"></div>
+        <p>Bilgisayardasın. AR için bu kodu telefonunla okut; sayfa telefonda açılır, «Evinde gör»e bas.</p>
+      </div>
+      <p class="demo-not" id="demo-not" hidden>Demo ürün: ad ve ölçüler örnek, mağazadan doğrulanacak.</p>
+      <p class="demo-not" id="cekim-not" hidden></p>
+    </aside>
+  </section>
+
+  <section id="olcu" class="olcu">
+    <div class="olcu-metin">
+      <p class="ust-baslik">Ölçü rehberi</p>
+      <h2>Hangi ölçü odana sığar?</h2>
+      <p>Plan yukarıdan bakış ve gerçek orantıda. Ölçü seçince halı plana göre büyür, küçülür.</p>
+      <div class="sekmeler" role="tablist">
+        <button role="tab" aria-selected="true" data-oda="salon">Salon</button>
+        <button role="tab" aria-selected="false" data-oda="yatak">Yatak odası</button>
+        <button role="tab" aria-selected="false" data-oda="yemek">Yemek odası</button>
+      </div>
+    </div>
+    <svg id="plan" viewBox="0 0 520 420" role="img" aria-label="Oda planı ve halı ölçüsü"></svg>
+  </section>
+
+  <section class="nasil">
+    <p class="ust-baslik">3 adımda</p>
+    <ol>
+      <li><b>Halını ve ölçünü seç.</b> Model, seçtiğin ölçüde hazırlanır.</li>
+      <li><b>«Evinde gör»e bas.</b> Telefon kamerası açılır, zemini birkaç saniye tara.</li>
+      <li><b>Halı yere serilir.</b> Gerçek boyutundadır; yürü, yaklaş, döndür.</li>
+    </ol>
+  </section>
+</main>
+
+<footer id="iletisim">
+  <div>
+    <p class="logo">GÜLNUR <small>Halı &amp; Perde</small></p>
+    <p>Özevler Mah. İvedik Cad. No: 151/A<br>Demetevler / Yenimahalle / Ankara</p>
+  </div>
+  <div>
+    <p><a href="tel:03123320707">0312 332 07 07</a><br><a href="tel:05415702938">0541 570 29 38</a></p>
+    <p>Pzt–Cmt 09:00–19:00 · Pazar kapalı</p>
+  </div>
+  <div>
+    <p><a href="https://www.instagram.com/gulnur_avm/" target="_blank" rel="noopener">Instagram</a> · <a href="https://goo.gl/maps/wRb87rKJgzU6FyGb6" target="_blank" rel="noopener">Yol tarifi</a></p>
+    <p><a href="mailto:info@gulnurhaliperde.com">info@gulnurhaliperde.com</a></p>
+  </div>
+</footer>
+
+<script src="vendor/qrcode.js"></script>
+<script type="module" src="perde.js"></script>
+<script type="module" src="uygulama.js"></script>
+</body>
+</html>

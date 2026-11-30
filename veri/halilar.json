@@ -1,0 +1,140 @@
+[
+ {
+  "id": "hali-1",
+  "ad": "Krem / Bej Çok Çizgili Çerçeve",
+  "marka": "",
+  "aciklama": "Krem kabartmalı zemin üzerinde bej ve kahve tonlarında iç içe çizgili çerçeve. Kısa kenarlarda beyaz saçak.",
+  "varsayilan_olcu": [
+   160,
+   230
+  ],
+  "sacak": true,
+  "kalinlik_mm": 9,
+  "modeller": [
+   {
+    "en": 160,
+    "boy": 230,
+    "glb": "modeller/hali-1-160x230.glb",
+    "usdz": "modeller/hali-1-160x230.usdz",
+    "kapak": "modeller/hali-1-160x230.jpg"
+   }
+  ],
+  "demo": false,
+  "pozlama": 0.72
+ },
+ {
+  "id": "krem-pastel-servi",
+  "ad": "Krem Pastel Klasik Servi",
+  "marka": "",
+  "aciklama": "Krem zemin üzerinde gri, mavi, gül kurusu ve bej servi motifleri. Gül kurusu ince bordür ve krem çiçekli geniş dış bordür, saçaklı.",
+  "varsayilan_olcu": [
+   160,
+   230
+  ],
+  "sacak": true,
+  "kalinlik_mm": 8,
+  "modeller": [
+   {
+    "en": 160,
+    "boy": 230,
+    "glb": "modeller/krem-pastel-servi-160x230.glb",
+    "usdz": "modeller/krem-pastel-servi-160x230.usdz",
+    "kapak": "modeller/krem-pastel-servi-160x230.jpg"
+   }
+  ],
+  "demo": false,
+  "pozlama": 0.69
+ },
+ {
+  "id": "hali-3",
+  "ad": "Krem / Gri Örgü Bordürlü",
+  "marka": "",
+  "aciklama": "Krem ve açık gri çizgili zemin, ince zincir bant ve gri geometrik örgü bordür. Kısa kenarlarda saçak.",
+  "varsayilan_olcu": [
+   160,
+   230
+  ],
+  "sacak": true,
+  "kalinlik_mm": 5.5,
+  "modeller": [
+   {
+    "en": 160,
+    "boy": 230,
+    "glb": "modeller/hali-3-160x230.glb",
+    "usdz": "modeller/hali-3-160x230.usdz",
+    "kapak": "modeller/hali-3-160x230.jpg"
+   }
+  ],
+  "demo": false,
+  "pozlama": 0.71
+ },
+ {
+  "id": "hali-4",
+  "ad": "Gri Çerçeveli Soyut",
+  "marka": "",
+  "aciklama": "Açık gri ve krem eskitme ızgara desenli zemin, geniş gri eskitme çerçeve. Kısa kenarlarda beyaz saçak.",
+  "varsayilan_olcu": [
+   150.0,
+   235.0
+  ],
+  "sacak": true,
+  "kalinlik_mm": 8.0,
+  "modeller": [
+   {
+    "en": 150.0,
+    "boy": 235.0,
+    "glb": "modeller/hali-4-150x235.glb",
+    "usdz": "modeller/hali-4-150x235.usdz",
+    "kapak": "modeller/hali-4-150x235.jpg"
+   }
+  ],
+  "demo": false,
+  "pozlama": 0.71
+ },
+ {
+  "id": "lacivert-kirmizi-gobekli",
+  "ad": "Lacivert / Kırmızı Göbekli Klasik",
+  "marka": "",
+  "aciklama": "Lacivert zemin üzerinde sıra sıra kırmızı gül göbekler ve kare desenler. Kırmızı geniş bordür, kısa kenarlarda mavi-kırmızı saçak.",
+  "varsayilan_olcu": [
+   160.0,
+   230.0
+  ],
+  "sacak": true,
+  "kalinlik_mm": 8.0,
+  "modeller": [
+   {
+    "en": 160.0,
+    "boy": 230.0,
+    "glb": "modeller/lacivert-kirmizi-gobekli-160x230.glb",
+    "usdz": "modeller/lacivert-kirmizi-gobekli-160x230.usdz",
+    "kapak": "modeller/lacivert-kirmizi-gobekli-160x230.jpg"
+   }
+  ],
+  "demo": false,
+  "pozlama": 0.61
+ },
+ {
+  "id": "hali-6",
+  "ad": "Kırmızı Üç Madalyonlu",
+  "marka": "",
+  "aciklama": "Kırmızı zemin, ortada dikey sıralı üç lacivert baklava madalyon. Lacivert-kırmızı çok bantlı bordür, kısa kenarlarda kırmızı saçak.",
+  "varsayilan_olcu": [
+   160,
+   230
+  ],
+  "sacak": true,
+  "kalinlik_mm": 8,
+  "modeller": [
+   {
+    "en": 160.0,
+    "boy": 230.0,
+    "glb": "modeller/hali-6-160x230.glb",
+    "usdz": "modeller/hali-6-160x230.usdz",
+    "kapak": "modeller/hali-6-160x230.jpg"
+   }
+  ],
+  "demo": false,
+  "pozlama": 0.7
+ }
+]
