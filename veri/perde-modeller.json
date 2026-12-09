@@ -1,0 +1,647 @@
+{
+ "enler": [
+  60,
+  80,
+  100,
+  120,
+  140,
+  160,
+  180,
+  200,
+  220,
+  240
+ ],
+ "boylar": [
+  160,
+  200,
+  260
+ ],
+ "not": "örnek renk — kumaş mağazada seçilir",
+ "turler": {
+  "stor": {
+   "ad": "Stor",
+   "modeller": {
+    "60x160": {
+     "glb": "modeller/perde/stor-60x160.glb",
+     "usdz": "modeller/perde/stor-60x160.usdz"
+    },
+    "80x160": {
+     "glb": "modeller/perde/stor-80x160.glb",
+     "usdz": "modeller/perde/stor-80x160.usdz"
+    },
+    "100x160": {
+     "glb": "modeller/perde/stor-100x160.glb",
+     "usdz": "modeller/perde/stor-100x160.usdz"
+    },
+    "120x160": {
+     "glb": "modeller/perde/stor-120x160.glb",
+     "usdz": "modeller/perde/stor-120x160.usdz"
+    },
+    "140x160": {
+     "glb": "modeller/perde/stor-140x160.glb",
+     "usdz": "modeller/perde/stor-140x160.usdz"
+    },
+    "160x160": {
+     "glb": "modeller/perde/stor-160x160.glb",
+     "usdz": "modeller/perde/stor-160x160.usdz"
+    },
+    "180x160": {
+     "glb": "modeller/perde/stor-180x160.glb",
+     "usdz": "modeller/perde/stor-180x160.usdz"
+    },
+    "200x160": {
+     "glb": "modeller/perde/stor-200x160.glb",
+     "usdz": "modeller/perde/stor-200x160.usdz"
+    },
+    "220x160": {
+     "glb": "modeller/perde/stor-220x160.glb",
+     "usdz": "modeller/perde/stor-220x160.usdz"
+    },
+    "240x160": {
+     "glb": "modeller/perde/stor-240x160.glb",
+     "usdz": "modeller/perde/stor-240x160.usdz"
+    },
+    "60x200": {
+     "glb": "modeller/perde/stor-60x200.glb",
+     "usdz": "modeller/perde/stor-60x200.usdz"
+    },
+    "80x200": {
+     "glb": "modeller/perde/stor-80x200.glb",
+     "usdz": "modeller/perde/stor-80x200.usdz"
+    },
+    "100x200": {
+     "glb": "modeller/perde/stor-100x200.glb",
+     "usdz": "modeller/perde/stor-100x200.usdz"
+    },
+    "120x200": {
+     "glb": "modeller/perde/stor-120x200.glb",
+     "usdz": "modeller/perde/stor-120x200.usdz"
+    },
+    "140x200": {
+     "glb": "modeller/perde/stor-140x200.glb",
+     "usdz": "modeller/perde/stor-140x200.usdz"
+    },
+    "160x200": {
+     "glb": "modeller/perde/stor-160x200.glb",
+     "usdz": "modeller/perde/stor-160x200.usdz"
+    },
+    "180x200": {
+     "glb": "modeller/perde/stor-180x200.glb",
+     "usdz": "modeller/perde/stor-180x200.usdz"
+    },
+    "200x200": {
+     "glb": "modeller/perde/stor-200x200.glb",
+     "usdz": "modeller/perde/stor-200x200.usdz"
+    },
+    "220x200": {
+     "glb": "modeller/perde/stor-220x200.glb",
+     "usdz": "modeller/perde/stor-220x200.usdz"
+    },
+    "240x200": {
+     "glb": "modeller/perde/stor-240x200.glb",
+     "usdz": "modeller/perde/stor-240x200.usdz"
+    },
+    "60x260": {
+     "glb": "modeller/perde/stor-60x260.glb",
+     "usdz": "modeller/perde/stor-60x260.usdz"
+    },
+    "80x260": {
+     "glb": "modeller/perde/stor-80x260.glb",
+     "usdz": "modeller/perde/stor-80x260.usdz"
+    },
+    "100x260": {
+     "glb": "modeller/perde/stor-100x260.glb",
+     "usdz": "modeller/perde/stor-100x260.usdz"
+    },
+    "120x260": {
+     "glb": "modeller/perde/stor-120x260.glb",
+     "usdz": "modeller/perde/stor-120x260.usdz"
+    },
+    "140x260": {
+     "glb": "modeller/perde/stor-140x260.glb",
+     "usdz": "modeller/perde/stor-140x260.usdz"
+    },
+    "160x260": {
+     "glb": "modeller/perde/stor-160x260.glb",
+     "usdz": "modeller/perde/stor-160x260.usdz"
+    },
+    "180x260": {
+     "glb": "modeller/perde/stor-180x260.glb",
+     "usdz": "modeller/perde/stor-180x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/perde/stor-200x260.glb",
+     "usdz": "modeller/perde/stor-200x260.usdz"
+    },
+    "220x260": {
+     "glb": "modeller/perde/stor-220x260.glb",
+     "usdz": "modeller/perde/stor-220x260.usdz"
+    },
+    "240x260": {
+     "glb": "modeller/perde/stor-240x260.glb",
+     "usdz": "modeller/perde/stor-240x260.usdz"
+    }
+   }
+  },
+  "zebra": {
+   "ad": "Zebra",
+   "modeller": {
+    "60x160": {
+     "glb": "modeller/perde/zebra-60x160.glb",
+     "usdz": "modeller/perde/zebra-60x160.usdz"
+    },
+    "80x160": {
+     "glb": "modeller/perde/zebra-80x160.glb",
+     "usdz": "modeller/perde/zebra-80x160.usdz"
+    },
+    "100x160": {
+     "glb": "modeller/perde/zebra-100x160.glb",
+     "usdz": "modeller/perde/zebra-100x160.usdz"
+    },
+    "120x160": {
+     "glb": "modeller/perde/zebra-120x160.glb",
+     "usdz": "modeller/perde/zebra-120x160.usdz"
+    },
+    "140x160": {
+     "glb": "modeller/perde/zebra-140x160.glb",
+     "usdz": "modeller/perde/zebra-140x160.usdz"
+    },
+    "160x160": {
+     "glb": "modeller/perde/zebra-160x160.glb",
+     "usdz": "modeller/perde/zebra-160x160.usdz"
+    },
+    "180x160": {
+     "glb": "modeller/perde/zebra-180x160.glb",
+     "usdz": "modeller/perde/zebra-180x160.usdz"
+    },
+    "200x160": {
+     "glb": "modeller/perde/zebra-200x160.glb",
+     "usdz": "modeller/perde/zebra-200x160.usdz"
+    },
+    "220x160": {
+     "glb": "modeller/perde/zebra-220x160.glb",
+     "usdz": "modeller/perde/zebra-220x160.usdz"
+    },
+    "240x160": {
+     "glb": "modeller/perde/zebra-240x160.glb",
+     "usdz": "modeller/perde/zebra-240x160.usdz"
+    },
+    "60x200": {
+     "glb": "modeller/perde/zebra-60x200.glb",
+     "usdz": "modeller/perde/zebra-60x200.usdz"
+    },
+    "80x200": {
+     "glb": "modeller/perde/zebra-80x200.glb",
+     "usdz": "modeller/perde/zebra-80x200.usdz"
+    },
+    "100x200": {
+     "glb": "modeller/perde/zebra-100x200.glb",
+     "usdz": "modeller/perde/zebra-100x200.usdz"
+    },
+    "120x200": {
+     "glb": "modeller/perde/zebra-120x200.glb",
+     "usdz": "modeller/perde/zebra-120x200.usdz"
+    },
+    "140x200": {
+     "glb": "modeller/perde/zebra-140x200.glb",
+     "usdz": "modeller/perde/zebra-140x200.usdz"
+    },
+    "160x200": {
+     "glb": "modeller/perde/zebra-160x200.glb",
+     "usdz": "modeller/perde/zebra-160x200.usdz"
+    },
+    "180x200": {
+     "glb": "modeller/perde/zebra-180x200.glb",
+     "usdz": "modeller/perde/zebra-180x200.usdz"
+    },
+    "200x200": {
+     "glb": "modeller/perde/zebra-200x200.glb",
+     "usdz": "modeller/perde/zebra-200x200.usdz"
+    },
+    "220x200": {
+     "glb": "modeller/perde/zebra-220x200.glb",
+     "usdz": "modeller/perde/zebra-220x200.usdz"
+    },
+    "240x200": {
+     "glb": "modeller/perde/zebra-240x200.glb",
+     "usdz": "modeller/perde/zebra-240x200.usdz"
+    },
+    "60x260": {
+     "glb": "modeller/perde/zebra-60x260.glb",
+     "usdz": "modeller/perde/zebra-60x260.usdz"
+    },
+    "80x260": {
+     "glb": "modeller/perde/zebra-80x260.glb",
+     "usdz": "modeller/perde/zebra-80x260.usdz"
+    },
+    "100x260": {
+     "glb": "modeller/perde/zebra-100x260.glb",
+     "usdz": "modeller/perde/zebra-100x260.usdz"
+    },
+    "120x260": {
+     "glb": "modeller/perde/zebra-120x260.glb",
+     "usdz": "modeller/perde/zebra-120x260.usdz"
+    },
+    "140x260": {
+     "glb": "modeller/perde/zebra-140x260.glb",
+     "usdz": "modeller/perde/zebra-140x260.usdz"
+    },
+    "160x260": {
+     "glb": "modeller/perde/zebra-160x260.glb",
+     "usdz": "modeller/perde/zebra-160x260.usdz"
+    },
+    "180x260": {
+     "glb": "modeller/perde/zebra-180x260.glb",
+     "usdz": "modeller/perde/zebra-180x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/perde/zebra-200x260.glb",
+     "usdz": "modeller/perde/zebra-200x260.usdz"
+    },
+    "220x260": {
+     "glb": "modeller/perde/zebra-220x260.glb",
+     "usdz": "modeller/perde/zebra-220x260.usdz"
+    },
+    "240x260": {
+     "glb": "modeller/perde/zebra-240x260.glb",
+     "usdz": "modeller/perde/zebra-240x260.usdz"
+    }
+   }
+  },
+  "plise": {
+   "ad": "Plise",
+   "modeller": {
+    "60x160": {
+     "glb": "modeller/perde/plise-60x160.glb",
+     "usdz": "modeller/perde/plise-60x160.usdz"
+    },
+    "80x160": {
+     "glb": "modeller/perde/plise-80x160.glb",
+     "usdz": "modeller/perde/plise-80x160.usdz"
+    },
+    "100x160": {
+     "glb": "modeller/perde/plise-100x160.glb",
+     "usdz": "modeller/perde/plise-100x160.usdz"
+    },
+    "120x160": {
+     "glb": "modeller/perde/plise-120x160.glb",
+     "usdz": "modeller/perde/plise-120x160.usdz"
+    },
+    "140x160": {
+     "glb": "modeller/perde/plise-140x160.glb",
+     "usdz": "modeller/perde/plise-140x160.usdz"
+    },
+    "160x160": {
+     "glb": "modeller/perde/plise-160x160.glb",
+     "usdz": "modeller/perde/plise-160x160.usdz"
+    },
+    "180x160": {
+     "glb": "modeller/perde/plise-180x160.glb",
+     "usdz": "modeller/perde/plise-180x160.usdz"
+    },
+    "200x160": {
+     "glb": "modeller/perde/plise-200x160.glb",
+     "usdz": "modeller/perde/plise-200x160.usdz"
+    },
+    "220x160": {
+     "glb": "modeller/perde/plise-220x160.glb",
+     "usdz": "modeller/perde/plise-220x160.usdz"
+    },
+    "240x160": {
+     "glb": "modeller/perde/plise-240x160.glb",
+     "usdz": "modeller/perde/plise-240x160.usdz"
+    },
+    "60x200": {
+     "glb": "modeller/perde/plise-60x200.glb",
+     "usdz": "modeller/perde/plise-60x200.usdz"
+    },
+    "80x200": {
+     "glb": "modeller/perde/plise-80x200.glb",
+     "usdz": "modeller/perde/plise-80x200.usdz"
+    },
+    "100x200": {
+     "glb": "modeller/perde/plise-100x200.glb",
+     "usdz": "modeller/perde/plise-100x200.usdz"
+    },
+    "120x200": {
+     "glb": "modeller/perde/plise-120x200.glb",
+     "usdz": "modeller/perde/plise-120x200.usdz"
+    },
+    "140x200": {
+     "glb": "modeller/perde/plise-140x200.glb",
+     "usdz": "modeller/perde/plise-140x200.usdz"
+    },
+    "160x200": {
+     "glb": "modeller/perde/plise-160x200.glb",
+     "usdz": "modeller/perde/plise-160x200.usdz"
+    },
+    "180x200": {
+     "glb": "modeller/perde/plise-180x200.glb",
+     "usdz": "modeller/perde/plise-180x200.usdz"
+    },
+    "200x200": {
+     "glb": "modeller/perde/plise-200x200.glb",
+     "usdz": "modeller/perde/plise-200x200.usdz"
+    },
+    "220x200": {
+     "glb": "modeller/perde/plise-220x200.glb",
+     "usdz": "modeller/perde/plise-220x200.usdz"
+    },
+    "240x200": {
+     "glb": "modeller/perde/plise-240x200.glb",
+     "usdz": "modeller/perde/plise-240x200.usdz"
+    },
+    "60x260": {
+     "glb": "modeller/perde/plise-60x260.glb",
+     "usdz": "modeller/perde/plise-60x260.usdz"
+    },
+    "80x260": {
+     "glb": "modeller/perde/plise-80x260.glb",
+     "usdz": "modeller/perde/plise-80x260.usdz"
+    },
+    "100x260": {
+     "glb": "modeller/perde/plise-100x260.glb",
+     "usdz": "modeller/perde/plise-100x260.usdz"
+    },
+    "120x260": {
+     "glb": "modeller/perde/plise-120x260.glb",
+     "usdz": "modeller/perde/plise-120x260.usdz"
+    },
+    "140x260": {
+     "glb": "modeller/perde/plise-140x260.glb",
+     "usdz": "modeller/perde/plise-140x260.usdz"
+    },
+    "160x260": {
+     "glb": "modeller/perde/plise-160x260.glb",
+     "usdz": "modeller/perde/plise-160x260.usdz"
+    },
+    "180x260": {
+     "glb": "modeller/perde/plise-180x260.glb",
+     "usdz": "modeller/perde/plise-180x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/perde/plise-200x260.glb",
+     "usdz": "modeller/perde/plise-200x260.usdz"
+    },
+    "220x260": {
+     "glb": "modeller/perde/plise-220x260.glb",
+     "usdz": "modeller/perde/plise-220x260.usdz"
+    },
+    "240x260": {
+     "glb": "modeller/perde/plise-240x260.glb",
+     "usdz": "modeller/perde/plise-240x260.usdz"
+    }
+   }
+  },
+  "ahsap": {
+   "ad": "Ahşap Jaluzi",
+   "modeller": {
+    "60x160": {
+     "glb": "modeller/perde/ahsap-60x160.glb",
+     "usdz": "modeller/perde/ahsap-60x160.usdz"
+    },
+    "80x160": {
+     "glb": "modeller/perde/ahsap-80x160.glb",
+     "usdz": "modeller/perde/ahsap-80x160.usdz"
+    },
+    "100x160": {
+     "glb": "modeller/perde/ahsap-100x160.glb",
+     "usdz": "modeller/perde/ahsap-100x160.usdz"
+    },
+    "120x160": {
+     "glb": "modeller/perde/ahsap-120x160.glb",
+     "usdz": "modeller/perde/ahsap-120x160.usdz"
+    },
+    "140x160": {
+     "glb": "modeller/perde/ahsap-140x160.glb",
+     "usdz": "modeller/perde/ahsap-140x160.usdz"
+    },
+    "160x160": {
+     "glb": "modeller/perde/ahsap-160x160.glb",
+     "usdz": "modeller/perde/ahsap-160x160.usdz"
+    },
+    "180x160": {
+     "glb": "modeller/perde/ahsap-180x160.glb",
+     "usdz": "modeller/perde/ahsap-180x160.usdz"
+    },
+    "200x160": {
+     "glb": "modeller/perde/ahsap-200x160.glb",
+     "usdz": "modeller/perde/ahsap-200x160.usdz"
+    },
+    "220x160": {
+     "glb": "modeller/perde/ahsap-220x160.glb",
+     "usdz": "modeller/perde/ahsap-220x160.usdz"
+    },
+    "240x160": {
+     "glb": "modeller/perde/ahsap-240x160.glb",
+     "usdz": "modeller/perde/ahsap-240x160.usdz"
+    },
+    "60x200": {
+     "glb": "modeller/perde/ahsap-60x200.glb",
+     "usdz": "modeller/perde/ahsap-60x200.usdz"
+    },
+    "80x200": {
+     "glb": "modeller/perde/ahsap-80x200.glb",
+     "usdz": "modeller/perde/ahsap-80x200.usdz"
+    },
+    "100x200": {
+     "glb": "modeller/perde/ahsap-100x200.glb",
+     "usdz": "modeller/perde/ahsap-100x200.usdz"
+    },
+    "120x200": {
+     "glb": "modeller/perde/ahsap-120x200.glb",
+     "usdz": "modeller/perde/ahsap-120x200.usdz"
+    },
+    "140x200": {
+     "glb": "modeller/perde/ahsap-140x200.glb",
+     "usdz": "modeller/perde/ahsap-140x200.usdz"
+    },
+    "160x200": {
+     "glb": "modeller/perde/ahsap-160x200.glb",
+     "usdz": "modeller/perde/ahsap-160x200.usdz"
+    },
+    "180x200": {
+     "glb": "modeller/perde/ahsap-180x200.glb",
+     "usdz": "modeller/perde/ahsap-180x200.usdz"
+    },
+    "200x200": {
+     "glb": "modeller/perde/ahsap-200x200.glb",
+     "usdz": "modeller/perde/ahsap-200x200.usdz"
+    },
+    "220x200": {
+     "glb": "modeller/perde/ahsap-220x200.glb",
+     "usdz": "modeller/perde/ahsap-220x200.usdz"
+    },
+    "240x200": {
+     "glb": "modeller/perde/ahsap-240x200.glb",
+     "usdz": "modeller/perde/ahsap-240x200.usdz"
+    },
+    "60x260": {
+     "glb": "modeller/perde/ahsap-60x260.glb",
+     "usdz": "modeller/perde/ahsap-60x260.usdz"
+    },
+    "80x260": {
+     "glb": "modeller/perde/ahsap-80x260.glb",
+     "usdz": "modeller/perde/ahsap-80x260.usdz"
+    },
+    "100x260": {
+     "glb": "modeller/perde/ahsap-100x260.glb",
+     "usdz": "modeller/perde/ahsap-100x260.usdz"
+    },
+    "120x260": {
+     "glb": "modeller/perde/ahsap-120x260.glb",
+     "usdz": "modeller/perde/ahsap-120x260.usdz"
+    },
+    "140x260": {
+     "glb": "modeller/perde/ahsap-140x260.glb",
+     "usdz": "modeller/perde/ahsap-140x260.usdz"
+    },
+    "160x260": {
+     "glb": "modeller/perde/ahsap-160x260.glb",
+     "usdz": "modeller/perde/ahsap-160x260.usdz"
+    },
+    "180x260": {
+     "glb": "modeller/perde/ahsap-180x260.glb",
+     "usdz": "modeller/perde/ahsap-180x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/perde/ahsap-200x260.glb",
+     "usdz": "modeller/perde/ahsap-200x260.usdz"
+    },
+    "220x260": {
+     "glb": "modeller/perde/ahsap-220x260.glb",
+     "usdz": "modeller/perde/ahsap-220x260.usdz"
+    },
+    "240x260": {
+     "glb": "modeller/perde/ahsap-240x260.glb",
+     "usdz": "modeller/perde/ahsap-240x260.usdz"
+    }
+   }
+  },
+  "metal": {
+   "ad": "Metal Jaluzi",
+   "modeller": {
+    "60x160": {
+     "glb": "modeller/perde/metal-60x160.glb",
+     "usdz": "modeller/perde/metal-60x160.usdz"
+    },
+    "80x160": {
+     "glb": "modeller/perde/metal-80x160.glb",
+     "usdz": "modeller/perde/metal-80x160.usdz"
+    },
+    "100x160": {
+     "glb": "modeller/perde/metal-100x160.glb",
+     "usdz": "modeller/perde/metal-100x160.usdz"
+    },
+    "120x160": {
+     "glb": "modeller/perde/metal-120x160.glb",
+     "usdz": "modeller/perde/metal-120x160.usdz"
+    },
+    "140x160": {
+     "glb": "modeller/perde/metal-140x160.glb",
+     "usdz": "modeller/perde/metal-140x160.usdz"
+    },
+    "160x160": {
+     "glb": "modeller/perde/metal-160x160.glb",
+     "usdz": "modeller/perde/metal-160x160.usdz"
+    },
+    "180x160": {
+     "glb": "modeller/perde/metal-180x160.glb",
+     "usdz": "modeller/perde/metal-180x160.usdz"
+    },
+    "200x160": {
+     "glb": "modeller/perde/metal-200x160.glb",
+     "usdz": "modeller/perde/metal-200x160.usdz"
+    },
+    "220x160": {
+     "glb": "modeller/perde/metal-220x160.glb",
+     "usdz": "modeller/perde/metal-220x160.usdz"
+    },
+    "240x160": {
+     "glb": "modeller/perde/metal-240x160.glb",
+     "usdz": "modeller/perde/metal-240x160.usdz"
+    },
+    "60x200": {
+     "glb": "modeller/perde/metal-60x200.glb",
+     "usdz": "modeller/perde/metal-60x200.usdz"
+    },
+    "80x200": {
+     "glb": "modeller/perde/metal-80x200.glb",
+     "usdz": "modeller/perde/metal-80x200.usdz"
+    },
+    "100x200": {
+     "glb": "modeller/perde/metal-100x200.glb",
+     "usdz": "modeller/perde/metal-100x200.usdz"
+    },
+    "120x200": {
+     "glb": "modeller/perde/metal-120x200.glb",
+     "usdz": "modeller/perde/metal-120x200.usdz"
+    },
+    "140x200": {
+     "glb": "modeller/perde/metal-140x200.glb",
+     "usdz": "modeller/perde/metal-140x200.usdz"
+    },
+    "160x200": {
+     "glb": "modeller/perde/metal-160x200.glb",
+     "usdz": "modeller/perde/metal-160x200.usdz"
+    },
+    "180x200": {
+     "glb": "modeller/perde/metal-180x200.glb",
+     "usdz": "modeller/perde/metal-180x200.usdz"
+    },
+    "200x200": {
+     "glb": "modeller/perde/metal-200x200.glb",
+     "usdz": "modeller/perde/metal-200x200.usdz"
+    },
+    "220x200": {
+     "glb": "modeller/perde/metal-220x200.glb",
+     "usdz": "modeller/perde/metal-220x200.usdz"
+    },
+    "240x200": {
+     "glb": "modeller/perde/metal-240x200.glb",
+     "usdz": "modeller/perde/metal-240x200.usdz"
+    },
+    "60x260": {
+     "glb": "modeller/perde/metal-60x260.glb",
+     "usdz": "modeller/perde/metal-60x260.usdz"
+    },
+    "80x260": {
+     "glb": "modeller/perde/metal-80x260.glb",
+     "usdz": "modeller/perde/metal-80x260.usdz"
+    },
+    "100x260": {
+     "glb": "modeller/perde/metal-100x260.glb",
+     "usdz": "modeller/perde/metal-100x260.usdz"
+    },
+    "120x260": {
+     "glb": "modeller/perde/metal-120x260.glb",
+     "usdz": "modeller/perde/metal-120x260.usdz"
+    },
+    "140x260": {
+     "glb": "modeller/perde/metal-140x260.glb",
+     "usdz": "modeller/perde/metal-140x260.usdz"
+    },
+    "160x260": {
+     "glb": "modeller/perde/metal-160x260.glb",
+     "usdz": "modeller/perde/metal-160x260.usdz"
+    },
+    "180x260": {
+     "glb": "modeller/perde/metal-180x260.glb",
+     "usdz": "modeller/perde/metal-180x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/perde/metal-200x260.glb",
+     "usdz": "modeller/perde/metal-200x260.usdz"
+    },
+    "220x260": {
+     "glb": "modeller/perde/metal-220x260.glb",
+     "usdz": "modeller/perde/metal-220x260.usdz"
+    },
+    "240x260": {
+     "glb": "modeller/perde/metal-240x260.glb",
+     "usdz": "modeller/perde/metal-240x260.usdz"
+    }
+   }
+  }
+ }
+}

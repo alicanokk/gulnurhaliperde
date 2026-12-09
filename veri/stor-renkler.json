@@ -1,0 +1,126 @@
+{
+ "kaynak": "Gülnur mağaza kartelası, 2026-12-05 fotoğrafları",
+ "not": "Renkler fotoğraftan alındı; ekranda yaklaşık görünür, kesin ton mağazada",
+ "renkler": [
+  {
+   "ad": "Kırık Beyaz",
+   "hex": "#dfdcda",
+   "kaynak_foto": "30"
+  },
+  {
+   "ad": "Ekru",
+   "hex": "#cdcbbc",
+   "kaynak_foto": "26"
+  },
+  {
+   "ad": "Bej",
+   "hex": "#c2bb9f",
+   "kaynak_foto": "26"
+  },
+  {
+   "ad": "Kum",
+   "hex": "#ada491",
+   "kaynak_foto": "26"
+  },
+  {
+   "ad": "Vizon",
+   "hex": "#937f70",
+   "kaynak_foto": "28"
+  },
+  {
+   "ad": "Kahve",
+   "hex": "#3d342f",
+   "kaynak_foto": "26"
+  },
+  {
+   "ad": "Gri",
+   "hex": "#777977",
+   "kaynak_foto": "26"
+  },
+  {
+   "ad": "Antrasit",
+   "hex": "#434f58",
+   "kaynak_foto": "28"
+  },
+  {
+   "ad": "Füme",
+   "hex": "#58646f",
+   "kaynak_foto": "28"
+  },
+  {
+   "ad": "Buz Mavisi",
+   "hex": "#bbc9d0",
+   "kaynak_foto": "30"
+  },
+  {
+   "ad": "Gök Mavisi",
+   "hex": "#a0c8dd",
+   "kaynak_foto": "30"
+  },
+  {
+   "ad": "Mavi",
+   "hex": "#839abe",
+   "kaynak_foto": "26"
+  },
+  {
+   "ad": "Lacivert",
+   "hex": "#173351",
+   "kaynak_foto": "28"
+  },
+  {
+   "ad": "Petrol Mavisi",
+   "hex": "#62818b",
+   "kaynak_foto": "28"
+  },
+  {
+   "ad": "Adaçayı",
+   "hex": "#94957a",
+   "kaynak_foto": "26"
+  },
+  {
+   "ad": "Orman Yeşili",
+   "hex": "#4a5d4b",
+   "kaynak_foto": "28"
+  },
+  {
+   "ad": "Sarı",
+   "hex": "#ccb64f",
+   "kaynak_foto": "30"
+  },
+  {
+   "ad": "Hardal",
+   "hex": "#988630",
+   "kaynak_foto": "26"
+  },
+  {
+   "ad": "Kiremit",
+   "hex": "#a26954",
+   "kaynak_foto": "26"
+  },
+  {
+   "ad": "Pudra",
+   "hex": "#c4b5b2",
+   "kaynak_foto": "26"
+  },
+  {
+   "ad": "Lila",
+   "hex": "#957396",
+   "kaynak_foto": "30"
+  },
+  {
+   "ad": "Mor",
+   "hex": "#524176",
+   "kaynak_foto": "30"
+  },
+  {
+   "ad": "Patlıcan",
+   "hex": "#5d4057",
+   "kaynak_foto": "26"
+  },
+  {
+   "ad": "Bordo",
+   "hex": "#72273a",
+   "kaynak_foto": "26"
+  }
+ ]
+}
