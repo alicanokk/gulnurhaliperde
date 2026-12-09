@@ -1,0 +1,326 @@
+{
+ "enler": [
+  150,
+  200,
+  250,
+  300
+ ],
+ "boylar": [
+  260
+ ],
+ "not": "Kumaş ve renk mağazada seçilir, ekranda yaklaşık görünür. Doku mağazada çekilen fotoğraftan kesildi; doku ölçeği tahmindir.",
+ "turler": {
+  "tul-01": {
+   "ad": "Renkli Puantiyeli Beyaz Tül",
+   "grup": "tul",
+   "gorsel": "img/magaza/perde/tul-01.jpg",
+   "gorsel_alt": "Mağazada asılı, renkli yuvarlak puantiyeli beyaz tül",
+   "opak": false,
+   "doku": "img/magaza/perde/doku/tul-01.png",
+   "modeller": {
+    "150x260": {
+     "glb": "modeller/tul-fon/tul-01-150x260.glb",
+     "usdz": "modeller/tul-fon/tul-01-150x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/tul-fon/tul-01-200x260.glb",
+     "usdz": "modeller/tul-fon/tul-01-200x260.usdz"
+    },
+    "250x260": {
+     "glb": "modeller/tul-fon/tul-01-250x260.glb",
+     "usdz": "modeller/tul-fon/tul-01-250x260.usdz"
+    },
+    "300x260": {
+     "glb": "modeller/tul-fon/tul-01-300x260.glb",
+     "usdz": "modeller/tul-fon/tul-01-300x260.usdz"
+    }
+   }
+  },
+  "tul-02": {
+   "ad": "İnce Çizgili Beyaz Tül",
+   "grup": "tul",
+   "gorsel": "img/magaza/perde/tul-02.jpg",
+   "gorsel_alt": "Mağazada asılı, ince çizgili, hafif dökümlü beyaz tül",
+   "opak": false,
+   "doku": "img/magaza/perde/doku/tul-02.png",
+   "modeller": {
+    "150x260": {
+     "glb": "modeller/tul-fon/tul-02-150x260.glb",
+     "usdz": "modeller/tul-fon/tul-02-150x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/tul-fon/tul-02-200x260.glb",
+     "usdz": "modeller/tul-fon/tul-02-200x260.usdz"
+    },
+    "250x260": {
+     "glb": "modeller/tul-fon/tul-02-250x260.glb",
+     "usdz": "modeller/tul-fon/tul-02-250x260.usdz"
+    },
+    "300x260": {
+     "glb": "modeller/tul-fon/tul-02-300x260.glb",
+     "usdz": "modeller/tul-fon/tul-02-300x260.usdz"
+    }
+   }
+  },
+  "tul-03": {
+   "ad": "Koyu Gri Kare Ağ Dokulu Tül",
+   "grup": "tul",
+   "gorsel": "img/magaza/perde/tul-03.jpg",
+   "gorsel_alt": "Koyu gri kare ağ dokulu tül",
+   "opak": false,
+   "doku": "img/magaza/perde/doku/tul-03.png",
+   "modeller": {
+    "150x260": {
+     "glb": "modeller/tul-fon/tul-03-150x260.glb",
+     "usdz": "modeller/tul-fon/tul-03-150x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/tul-fon/tul-03-200x260.glb",
+     "usdz": "modeller/tul-fon/tul-03-200x260.usdz"
+    },
+    "250x260": {
+     "glb": "modeller/tul-fon/tul-03-250x260.glb",
+     "usdz": "modeller/tul-fon/tul-03-250x260.usdz"
+    },
+    "300x260": {
+     "glb": "modeller/tul-fon/tul-03-300x260.glb",
+     "usdz": "modeller/tul-fon/tul-03-300x260.usdz"
+    }
+   }
+  },
+  "tul-04": {
+   "ad": "Bej Kare Ağ Dokulu Tül",
+   "grup": "tul",
+   "gorsel": "img/magaza/perde/tul-04.jpg",
+   "gorsel_alt": "Bej ve krem kare ağ dokulu tül",
+   "opak": false,
+   "doku": "img/magaza/perde/doku/tul-04.png",
+   "modeller": {
+    "150x260": {
+     "glb": "modeller/tul-fon/tul-04-150x260.glb",
+     "usdz": "modeller/tul-fon/tul-04-150x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/tul-fon/tul-04-200x260.glb",
+     "usdz": "modeller/tul-fon/tul-04-200x260.usdz"
+    },
+    "250x260": {
+     "glb": "modeller/tul-fon/tul-04-250x260.glb",
+     "usdz": "modeller/tul-fon/tul-04-250x260.usdz"
+    },
+    "300x260": {
+     "glb": "modeller/tul-fon/tul-04-300x260.glb",
+     "usdz": "modeller/tul-fon/tul-04-300x260.usdz"
+    }
+   }
+  },
+  "tul-05": {
+   "ad": "Noktalı Çizgi Desenli Beyaz Tül",
+   "grup": "tul",
+   "gorsel": "img/magaza/perde/tul-05.jpg",
+   "gorsel_alt": "Mağazada asılı, ince noktalı çizgi desenli beyaz tül",
+   "opak": false,
+   "doku": "img/magaza/perde/doku/tul-05.png",
+   "modeller": {
+    "150x260": {
+     "glb": "modeller/tul-fon/tul-05-150x260.glb",
+     "usdz": "modeller/tul-fon/tul-05-150x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/tul-fon/tul-05-200x260.glb",
+     "usdz": "modeller/tul-fon/tul-05-200x260.usdz"
+    },
+    "250x260": {
+     "glb": "modeller/tul-fon/tul-05-250x260.glb",
+     "usdz": "modeller/tul-fon/tul-05-250x260.usdz"
+    },
+    "300x260": {
+     "glb": "modeller/tul-fon/tul-05-300x260.glb",
+     "usdz": "modeller/tul-fon/tul-05-300x260.usdz"
+    }
+   }
+  },
+  "tul-06": {
+   "ad": "Beyaz Küçük Kare Ağ Dokulu Tül",
+   "grup": "tul",
+   "gorsel": "img/magaza/perde/tul-06.jpg",
+   "gorsel_alt": "Beyaz, küçük kare ağ dokulu tül",
+   "opak": false,
+   "doku": "img/magaza/perde/doku/tul-06.png",
+   "modeller": {
+    "150x260": {
+     "glb": "modeller/tul-fon/tul-06-150x260.glb",
+     "usdz": "modeller/tul-fon/tul-06-150x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/tul-fon/tul-06-200x260.glb",
+     "usdz": "modeller/tul-fon/tul-06-200x260.usdz"
+    },
+    "250x260": {
+     "glb": "modeller/tul-fon/tul-06-250x260.glb",
+     "usdz": "modeller/tul-fon/tul-06-250x260.usdz"
+    },
+    "300x260": {
+     "glb": "modeller/tul-fon/tul-06-300x260.glb",
+     "usdz": "modeller/tul-fon/tul-06-300x260.usdz"
+    }
+   }
+  },
+  "tul-07": {
+   "ad": "İnce Kısa Çizgili Şeffaf Tül",
+   "grup": "tul",
+   "gorsel": "img/magaza/perde/tul-07.jpg",
+   "gorsel_alt": "Beyaz, ince kısa çizgi desenli şeffaf tül",
+   "opak": false,
+   "doku": "img/magaza/perde/doku/tul-07.png",
+   "modeller": {
+    "150x260": {
+     "glb": "modeller/tul-fon/tul-07-150x260.glb",
+     "usdz": "modeller/tul-fon/tul-07-150x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/tul-fon/tul-07-200x260.glb",
+     "usdz": "modeller/tul-fon/tul-07-200x260.usdz"
+    },
+    "250x260": {
+     "glb": "modeller/tul-fon/tul-07-250x260.glb",
+     "usdz": "modeller/tul-fon/tul-07-250x260.usdz"
+    },
+    "300x260": {
+     "glb": "modeller/tul-fon/tul-07-300x260.glb",
+     "usdz": "modeller/tul-fon/tul-07-300x260.usdz"
+    }
+   }
+  },
+  "tul-08": {
+   "ad": "Yatay Şeritli Beyaz Tül",
+   "grup": "tul",
+   "gorsel": "img/magaza/perde/tul-08.jpg",
+   "gorsel_alt": "Beyaz, yatay şeritli kare ağ dokulu tül",
+   "opak": false,
+   "doku": "img/magaza/perde/doku/tul-08.png",
+   "modeller": {
+    "150x260": {
+     "glb": "modeller/tul-fon/tul-08-150x260.glb",
+     "usdz": "modeller/tul-fon/tul-08-150x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/tul-fon/tul-08-200x260.glb",
+     "usdz": "modeller/tul-fon/tul-08-200x260.usdz"
+    },
+    "250x260": {
+     "glb": "modeller/tul-fon/tul-08-250x260.glb",
+     "usdz": "modeller/tul-fon/tul-08-250x260.usdz"
+    },
+    "300x260": {
+     "glb": "modeller/tul-fon/tul-08-300x260.glb",
+     "usdz": "modeller/tul-fon/tul-08-300x260.usdz"
+    }
+   }
+  },
+  "tul-09": {
+   "ad": "Beyaz İri Kare Ağ Dokulu Tül",
+   "grup": "tul",
+   "gorsel": "img/magaza/perde/tul-09.jpg",
+   "gorsel_alt": "Beyaz, iri kare ağ dokulu tül",
+   "opak": false,
+   "doku": "img/magaza/perde/doku/tul-09.png",
+   "modeller": {
+    "150x260": {
+     "glb": "modeller/tul-fon/tul-09-150x260.glb",
+     "usdz": "modeller/tul-fon/tul-09-150x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/tul-fon/tul-09-200x260.glb",
+     "usdz": "modeller/tul-fon/tul-09-200x260.usdz"
+    },
+    "250x260": {
+     "glb": "modeller/tul-fon/tul-09-250x260.glb",
+     "usdz": "modeller/tul-fon/tul-09-250x260.usdz"
+    },
+    "300x260": {
+     "glb": "modeller/tul-fon/tul-09-300x260.glb",
+     "usdz": "modeller/tul-fon/tul-09-300x260.usdz"
+    }
+   }
+  },
+  "fon-01": {
+   "ad": "Yeşilimsi Gri Dokulu Fon Kumaş",
+   "grup": "fon",
+   "gorsel": "img/magaza/perde/fon-01.jpg",
+   "gorsel_alt": "Yeşilimsi gri ve bej iplikli, dokulu fon perde kumaşı",
+   "opak": true,
+   "doku": "img/magaza/perde/doku/fon-01.jpg",
+   "modeller": {
+    "150x260": {
+     "glb": "modeller/tul-fon/fon-01-150x260.glb",
+     "usdz": "modeller/tul-fon/fon-01-150x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/tul-fon/fon-01-200x260.glb",
+     "usdz": "modeller/tul-fon/fon-01-200x260.usdz"
+    },
+    "250x260": {
+     "glb": "modeller/tul-fon/fon-01-250x260.glb",
+     "usdz": "modeller/tul-fon/fon-01-250x260.usdz"
+    },
+    "300x260": {
+     "glb": "modeller/tul-fon/fon-01-300x260.glb",
+     "usdz": "modeller/tul-fon/fon-01-300x260.usdz"
+    }
+   }
+  },
+  "fon-02": {
+   "ad": "Bej-Haki Dokulu Fon Kumaş",
+   "grup": "fon",
+   "gorsel": "img/magaza/perde/fon-02.jpg",
+   "gorsel_alt": "Bej-haki tonlu, dokulu fon perde kumaşı",
+   "opak": true,
+   "doku": "img/magaza/perde/doku/fon-02.jpg",
+   "modeller": {
+    "150x260": {
+     "glb": "modeller/tul-fon/fon-02-150x260.glb",
+     "usdz": "modeller/tul-fon/fon-02-150x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/tul-fon/fon-02-200x260.glb",
+     "usdz": "modeller/tul-fon/fon-02-200x260.usdz"
+    },
+    "250x260": {
+     "glb": "modeller/tul-fon/fon-02-250x260.glb",
+     "usdz": "modeller/tul-fon/fon-02-250x260.usdz"
+    },
+    "300x260": {
+     "glb": "modeller/tul-fon/fon-02-300x260.glb",
+     "usdz": "modeller/tul-fon/fon-02-300x260.usdz"
+    }
+   }
+  },
+  "fon-03": {
+   "ad": "Gri Dokulu Fon Kumaş",
+   "grup": "fon",
+   "gorsel": "img/magaza/perde/fon-03.jpg",
+   "gorsel_alt": "Gri, dokulu fon perde kumaşı",
+   "opak": true,
+   "doku": "img/magaza/perde/doku/fon-03.jpg",
+   "modeller": {
+    "150x260": {
+     "glb": "modeller/tul-fon/fon-03-150x260.glb",
+     "usdz": "modeller/tul-fon/fon-03-150x260.usdz"
+    },
+    "200x260": {
+     "glb": "modeller/tul-fon/fon-03-200x260.glb",
+     "usdz": "modeller/tul-fon/fon-03-200x260.usdz"
+    },
+    "250x260": {
+     "glb": "modeller/tul-fon/fon-03-250x260.glb",
+     "usdz": "modeller/tul-fon/fon-03-250x260.usdz"
+    },
+    "300x260": {
+     "glb": "modeller/tul-fon/fon-03-300x260.glb",
+     "usdz": "modeller/tul-fon/fon-03-300x260.usdz"
+    }
+   }
+  }
+ }
+}

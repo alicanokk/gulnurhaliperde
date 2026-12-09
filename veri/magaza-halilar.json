@@ -1,0 +1,40 @@
+{
+ "_not": "Alican'ın 2026-12-05 mağazada çektiği halı fotoğrafları (gülnurhalı karışık içerik). Ad ve kod yok; adlar görünüşe göre konuldu. Düzleştirme: araclar/magaza_hali/duzlestir.py. Ölçüler (80x150) yalnız 3D'li 4 halıda, yer karolarından yaklaşık. 2026-12-07 kusur taraması: 6, 11, 12 çıkarıldı; 4 ve 17'nin 3D'si kaldırıldı; kenarlar kırpıldı (araclar/magaza_hali/kusur_kirp.py). Son denetim: 4, 9, 16, 17 de çıkarıldı (bulanık/parlama); 8'in üstü kırpıldı. 2026-12-07 ikinci karar (Alican: tam olmayanları kaldır): yalnız dört kenarı ve saçağı tam görünen 3 kaldı; 03 kenar payıyla yeniden düzleştirildi (kusur_kirp.py sonu).",
+ "marka": {
+  "id": "magaza",
+  "ad": "Mağazadan",
+  "sayi": 1
+ },
+ "halilar": [
+  {
+   "id": "magaza-03",
+   "ad": "Gri-Bej Eskitme Desenli Halı",
+   "marka": "Mağazadan",
+   "marka_id": "magaza",
+   "koleksiyon": "magaza",
+   "gorsel": "./img/magaza-hali/mh-03.jpg",
+   "gorsel_px": [
+    860,
+    1660
+   ],
+   "kaynak_kisa": "Fotoğraf: Gülnur Halı & Perde mağazası",
+   "kaynak_foto": "WhatsApp Image 2026-12-05 at 12.26.32.jpeg",
+   "olculer": [
+    {
+     "en": 80,
+     "boy": 150,
+     "yaklasik": true,
+     "glb": "./modeller/magaza/mh-03-80x150.glb",
+     "usdz": "./modeller/magaza/mh-03-80x150.usdz"
+    }
+   ],
+   "varsayilan_olcu": [
+    80,
+    150
+   ],
+   "kalinlik_mm": 8,
+   "sacak": true,
+   "aciklama": "Mağazamızda serip çektiğimiz halı. 3D model fotoğraftan yapıldı; ölçü yer karolarından yaklaşık 80 × 150 cm hesaplandı. Kesin ölçü ve model adı için bize sorun."
+  }
+ ]
+}

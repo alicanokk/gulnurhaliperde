@@ -1,120 +1,302 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gülnur Halı & Perde — Demetevler, Ankara</title>
-<meta name="description" content="Halıyı almadan önce kendi evinizde, gerçek ölçüsünde görün. Gülnur Halı & Perde, İvedik Cad. 151/A Demetevler.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gülnur Halı &amp; Perde · Demetevler, Ankara</title>
+<meta name="description" content="Gülnur Halı & Perde, İvedik Cad. No: 151/A, Demetevler / Ankara. Aris, Acar, Vizon ve Saten halıları; stor, zebra, plise ve jaluzi perdeler. 3D ve «Odamda gör» ile evinizde deneyin.">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 fill=%22%230d0c0b%22/%3E%3Ctext x=%2232%22 y=%2246%22 font-family=%22Georgia,serif%22 font-size=%2240%22 fill=%22%23d6bf95%22 text-anchor=%22middle%22%3EG%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="stil.css">
 <script type="module" src="vendor/model-viewer.min.js"></script>
+<script src="vendor/qrcode.js" defer></script>
+<script type="module" src="uygulama.js"></script>
 </head>
-<body class="perde-acik-degil">
+<body class="kilitli">
 
-<!-- Giriş perdesi (Three.js) -->
-<div id="perde" aria-label="Giriş perdesi, açmak için dokunun" role="button" tabindex="0">
-  <div id="perde-yazi">
-    <span class="perde-marka">GÜLNUR</span>
-    <span class="perde-alt">Halı &amp; Perde · Demetevler</span>
-    <span class="perde-ipucu">Açmak için dokunun</span>
+<!-- 1–2 · Açılış perdesi -->
+<div class="acilis" id="acilis" aria-label="Açılış">
+  <canvas id="perde-tuval" aria-hidden="true"></canvas>
+  <div class="acilis-boru" aria-hidden="true"></div>
+  <div class="acilis-yazi" id="acilis-yazi">
+    <p class="acilis-ust">Demetevler · Ankara</p>
+    <h1 class="acilis-ad"><span>Gülnur</span></h1>
+    <p class="acilis-alt">Halı <i>&amp;</i> Perde</p>
   </div>
+  <button class="acilis-gir" id="acilis-gir" type="button">
+    <span class="cizgi"></span><span>Perdeyi aç</span><span class="cizgi"></span>
+  </button>
 </div>
 
-<header class="ust">
-  <a class="logo" href="#">GÜLNUR <small>Halı &amp; Perde</small></a>
-  <nav>
-    <a href="#hali">Halı</a>
-    <a href="#olcu">Ölçü rehberi</a>
+<header class="ust" id="ust">
+  <a class="logo" href="#tanitim" aria-label="Gülnur Halı & Perde, başa dön">Gülnur<small>Halı &amp; Perde</small></a>
+  <nav class="menu" id="menu" aria-label="Bölümler">
+    <a href="#tanitim">Mağaza</a>
+    <a href="#halilar">Halılar</a>
+    <a href="#odamda">Odamda gör</a>
+    <a href="#perde">Perde</a>
     <a href="#iletisim">İletişim</a>
   </nav>
-  <a class="wa-ust" href="https://wa.me/905415702938" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="ust-wa" href="https://wa.me/905415702938" target="_blank" rel="noopener">WhatsApp</a>
+  <button class="menu-ac" id="menu-ac" type="button" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span></button>
 </header>
 
 <main>
-  <section class="giris">
-    <p class="ust-baslik">Almadan önce evinde gör</p>
-    <h1>Halıyı kendi zemininde,<br>gerçek ölçüsünde dene.</h1>
-    <p class="giris-alt">Telefonunla kamerayı aç, halıyı salonuna koy, etrafında dolaş. Beğendiğin ölçüyü WhatsApp'tan bize yaz.</p>
-  </section>
+<!-- 3 · Tanıtım -->
+<section class="tanitim" id="tanitim">
+  <div class="tanitim-ust">
+    <p class="etiket gor">Mağaza · İvedik Caddesi 151/A</p>
+    <h2 class="buyuk gor">Halıyı yerde açıp bakın,<br><em>perdenin kumaşına dokunun.</em></h2>
+  </div>
+  <div class="tanitim-sahne">
+    <figure class="t-foto t-foto-1 gor"><img src="img/magaza-ic.jpg" alt="Gülnur Halı & Perde mağazasının içi: yerde katlı halı yığınları" loading="lazy"><figcaption>Mağaza içi</figcaption></figure>
+    <figure class="t-foto t-foto-2 gor"><img src="img/magaza-cephe.jpg" alt="Gülnur Halı & Perde mağaza cephesi, İvedik Caddesi" loading="lazy"><figcaption>Cephe, Demetevler</figcaption></figure>
+    <figure class="t-foto t-foto-3 gor"><img src="img/magaza-sergi.jpg" alt="Mağazada serili halılar ve duvardaki halı sergisi" loading="lazy"><figcaption>Serilmeye hazır</figcaption></figure>
+    <div class="t-metin gor">
+      <p>Gülnur Halı &amp; Perde, Ankara Demetevler'de İvedik Caddesi üzerinde bir halı ve perde mağazası. Mağazada halıları yerde açıp bakabilir, perde kumaşlarını görüp dokunabilirsiniz.</p>
+      <p>Bu sitede Aris, Acar, Vizon ve Saten kataloglarını gezebilir, beğendiğiniz halıyı 3D çevirip telefonunuzla kendi odanızın zeminine gerçek ölçüsünde serebilirsiniz.</p>
+    </div>
+  </div>
+  <ul class="sayilar gor" aria-label="Katalog özeti">
+    <li><b data-say="588">588</b><span>halı katalogda</span></li>
+    <li><b data-say="4">4</b><span>marka: Aris, Acar, Vizon, Saten</span></li>
+    <li><b data-say="441">441</b><span>halı 3D ve «Odamda gör» ile</span></li>
+  </ul>
+</section>
 
-  <section id="hali" class="urun">
-    <div class="sahne">
-      <model-viewer id="mv"
-        alt="Çerçeve desenli lacivert-beyaz halı, 3D model"
+<!-- 4 · Halılar -->
+<section class="halilar" id="halilar">
+  <div class="bolum-bas">
+    <p class="etiket gor">Koleksiyon</p>
+    <h2 class="buyuk gor">Mağazada,<br><em>serilmeye hazır.</em></h2>
+    <p class="aciklama gor">Markaya ve koleksiyona göre gezin. Bir halıya dokunun: büyük görsel, ölçüler, 3D ve «Odamda gör» açılır.</p>
+  </div>
+  <div class="suzgec" id="suzgec">
+    <div class="markalar" id="markalar" role="tablist" aria-label="Marka"></div>
+    <div class="suzgec-alt">
+      <label class="secici"><span>Koleksiyon</span>
+        <select id="koleksiyon" aria-label="Koleksiyon"></select>
+      </label>
+      <label class="secici kutu"><input type="checkbox" id="yalniz3d"><span>Yalnız 3D olanlar</span></label>
+      <p class="sayac" id="sayac" aria-live="polite"></p>
+    </div>
+  </div>
+  <div class="zemin" id="zemin" aria-live="polite"></div>
+  <div class="daha"><button type="button" id="daha" class="dugme-cizgi">Daha fazla göster</button></div>
+  <p class="kucuk-not">Görseller ve ölçüler üreticilerin kataloglarından alınmıştır. Stok ve fiyat için mağazaya sorun.</p>
+</section>
+
+<!-- 5 · Odamda gör -->
+<section class="odamda" id="odamda">
+  <div class="odamda-ic">
+    <div class="odamda-metin">
+      <p class="etiket gor">Odamda gör</p>
+      <h2 class="buyuk gor">Almadan önce,<br><em>kendi zemininizde.</em></h2>
+      <ol class="adimlar gor">
+        <li><b>01</b><span>Halıyı seçin, ölçüsüne dokunun.</span></li>
+        <li><b>02</b><span>«Odamda gör»e basın; telefonun kamerası açılır.</span></li>
+        <li><b>03</b><span>Halı zemine gerçek boyutunda serilir. Etrafında dolaşın, koltuğa ve masaya göre bakın.</span></li>
+      </ol>
+      <p class="kucuk-not gor">Android'de Chrome, iPhone'da Safari ile çalışır. Bilgisayardaysanız kodu telefonunuzla okutun.</p>
+      <div class="odamda-dugmeler gor">
+        <button type="button" class="dugme" id="odamda-ar">Odamda gör</button>
+        <span class="odamda-olcu" id="odamda-olcu"></span>
+      </div>
+    </div>
+    <div class="odamda-sahne gor">
+      <model-viewer id="odamda-mv"
         ar ar-modes="scene-viewer webxr quick-look" ar-placement="floor" ar-scale="fixed"
-        camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1500" rotation-per-second="12deg"
-        camera-orbit="25deg 60deg 82%" field-of-view="28deg" min-camera-orbit="auto 10deg auto" max-camera-orbit="auto 88deg auto"
-        shadow-intensity="1.1" shadow-softness="0.8" exposure="1.05" environment-image="neutral"
-        interaction-prompt="auto" loading="eager">
-        <button slot="ar-button" class="ar-dugme">Evinde gör</button>
-        <div slot="progress-bar" class="yukleniyor"><span></span></div>
+        camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="800" rotation-per-second="10deg"
+        camera-orbit="30deg 62deg 85%" field-of-view="26deg" min-camera-orbit="auto 10deg auto" max-camera-orbit="auto 85deg auto"
+        shadow-intensity="1.2" shadow-softness="0.9" exposure="1.05" environment-image="neutral"
+        interaction-prompt="none" loading="lazy" reveal="auto">
+        <button slot="ar-button" hidden></button>
       </model-viewer>
-      <p class="sahne-ipucu">Sürükle: döndür · İki parmak / tekerlek: yaklaş</p>
+      <div class="odamda-qr" id="odamda-qr" hidden><div id="odamda-qr-kod"></div><span>Telefonla okutun</span></div>
+      <p class="odamda-ad" id="odamda-ad"></p>
     </div>
+  </div>
+</section>
 
-    <aside class="kart">
-      <div class="halilar" id="halilar" aria-label="Halı seç"></div>
-      <p class="kart-ust" id="k-marka">Gülnur seçkisi</p>
-      <h2 id="k-ad">—</h2>
-      <p id="k-aciklama" class="kart-metin"></p>
-      <p class="etiket">Ölçü</p>
-      <div class="olculer" id="olculer" role="radiogroup" aria-label="Halı ölçüsü"></div>
-      <p class="gercek" id="gercek">—</p>
-      <div class="dugmeler">
-        <button class="ana" id="ar-ac">Evinde gör (AR)</button>
-        <a class="ikincil" id="wa-sor" target="_blank" rel="noopener" href="#">WhatsApp'tan sor</a>
-      </div>
-      <div class="qr" id="qr-kutu" hidden>
-        <div id="qr"></div>
-        <p>Bilgisayardasın. AR için bu kodu telefonunla okut; sayfa telefonda açılır, «Evinde gör»e bas.</p>
-      </div>
-      <p class="demo-not" id="demo-not" hidden>Demo ürün: ad ve ölçüler örnek, mağazadan doğrulanacak.</p>
-      <p class="demo-not" id="cekim-not" hidden></p>
-    </aside>
-  </section>
+<!-- 6 · Halıdan perdeye geçiş -->
+<section class="gecis" id="gecis" aria-label="Halıdan perdeye geçiş">
+  <div class="gecis-sahne">
+    <div class="gecis-arka"><img src="img/magaza-sergi.jpg" alt="" aria-hidden="true"></div>
+    <p class="gecis-yazi gecis-yazi-1">Zeminden</p>
+    <canvas id="tul-tuval" aria-hidden="true"></canvas>
+    <p class="gecis-yazi gecis-yazi-2">pencereye.</p>
+  </div>
+</section>
 
-  <section id="olcu" class="olcu">
-    <div class="olcu-metin">
-      <p class="ust-baslik">Ölçü rehberi</p>
-      <h2>Hangi ölçü odana sığar?</h2>
-      <p>Plan yukarıdan bakış ve gerçek orantıda. Ölçü seçince halı plana göre büyür, küçülür.</p>
-      <div class="sekmeler" role="tablist">
-        <button role="tab" aria-selected="true" data-oda="salon">Salon</button>
-        <button role="tab" aria-selected="false" data-oda="yatak">Yatak odası</button>
-        <button role="tab" aria-selected="false" data-oda="yemek">Yemek odası</button>
+<section class="perde" id="perde">
+  <div class="bolum-bas">
+    <p class="etiket gor">Perde</p>
+    <h2 class="buyuk gor">Perdeyi,<br><em>kendi duvarınızda görün.</em></h2>
+    <p class="aciklama gor">Perde çeşitlerimiz dört grupta: perdeler, motorlu sistemler, fon kumaşlar ve aksesuarlar. Stor, zebra, plise ve jaluziyi 3D çevirebilir, «Odamda gör» ile telefonunuzla duvarınıza gerçek ölçüsünde asabilirsiniz.</p>
+  </div>
+
+  <div class="stor-serit gor" aria-labelledby="stor-baslik">
+    <div class="stor-bas">
+      <h3 id="stor-baslik">Stor perdeler</h3>
+      <p>Beş stor çeşidi; hepsi 3D ve «Odamda gör» ile.</p>
+    </div>
+    <div class="stor-liste" id="stor-liste"></div>
+  </div>
+
+  <div class="p-suzgec">
+    <div class="markalar" id="perde-gruplar" role="tablist" aria-label="Perde grubu"></div>
+    <p class="sayac" id="perde-sayac" aria-live="polite"></p>
+  </div>
+  <div class="p-izgara" id="perde-izgara" aria-live="polite"></div>
+  <p class="kucuk-not p-not">Görsellerin çoğu Gülnur Halı &amp; Perde'nin önceki sitesinden alınmıştır; Tül Perdeler ve Düz Fon Kumaşlar görselleri mağazamızda çekildi. Stor ve zebrada renkler mağaza kartelamızdan alındı, ekranda yaklaşık görünür. Diğer 3D modellerde renk örnektir; kumaş ve renk mağazada seçilir.</p>
+
+  <div class="tf-serit gor" id="tf-serit" aria-labelledby="tf-baslik" hidden>
+    <div class="tf-bas">
+      <h3 id="tf-baslik">Mağazamızdaki tüller ve fon kumaşlar</h3>
+      <p>Mağazada çektiğimiz dokuz tül ve üç fon kumaş; hepsi pileli perde olarak 3D ve «Odamda gör» ile. Kumaş ve renk mağazada seçilir, ekranda yaklaşık görünür.</p>
+    </div>
+    <div class="tf-izgara" id="tf-izgara"></div>
+  </div>
+  <div class="magaza-serit gor" aria-labelledby="ms-perde-baslik">
+    <div class="ms-bas">
+      <h3 id="ms-perde-baslik">Mağazamızdaki tüller ve fon kumaşlar</h3>
+      <p>Mağazamızda asılı tüller, fon kumaşlar ve vitrin. Kumaşa gelip dokunabilirsiniz.</p>
+    </div>
+    <div class="ms-liste" id="ms-perde"></div>
+  </div>
+  <div class="magaza-serit gor" aria-labelledby="ms-kartela-baslik">
+    <div class="ms-bas">
+      <h3 id="ms-kartela-baslik">Renk kartelası</h3>
+      <p>Mağazadaki kumaş kartelaları. Stor renk seçicideki renkler bunlardan alındı; kesin ton mağazada görülür.</p>
+    </div>
+    <div class="ms-liste" id="ms-kartela"></div>
+  </div>
+
+  <div class="perde-ic">
+    <figure class="p-foto gor"><img src="img/magaza-perde.jpg" alt="Mağazada asılı perde örnekleri" loading="lazy"><figcaption>Mağazada asılı örnekler</figcaption></figure>
+    <div class="p-magaza gor">
+      <p>Kumaşları mağazada görebilir, model ve ölçü için bize yazabilirsiniz.</p>
+      <div class="perde-cta">
+        <a class="dugme" href="https://wa.me/905415702938?text=Merhaba%2C%20perde%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Perde için WhatsApp'tan yazın</a>
+        <a class="dugme-cizgi" href="tel:+903123320707">0312 332 07 07</a>
       </div>
     </div>
-    <svg id="plan" viewBox="0 0 520 420" role="img" aria-label="Oda planı ve halı ölçüsü"></svg>
-  </section>
-
-  <section class="nasil">
-    <p class="ust-baslik">3 adımda</p>
-    <ol>
-      <li><b>Halını ve ölçünü seç.</b> Model, seçtiğin ölçüde hazırlanır.</li>
-      <li><b>«Evinde gör»e bas.</b> Telefon kamerası açılır, zemini birkaç saniye tara.</li>
-      <li><b>Halı yere serilir.</b> Gerçek boyutundadır; yürü, yaklaş, döndür.</li>
-    </ol>
-  </section>
+    <figure class="p-foto p-foto-2 gor"><img src="img/magaza-fon.jpg" alt="Mağazada fon perde kumaşları" loading="lazy"><figcaption>Kumaşlar mağazada</figcaption></figure>
+  </div>
+</section>
 </main>
 
-<footer id="iletisim">
-  <div>
-    <p class="logo">GÜLNUR <small>Halı &amp; Perde</small></p>
-    <p>Özevler Mah. İvedik Cad. No: 151/A<br>Demetevler / Yenimahalle / Ankara</p>
+<footer class="iletisim" id="iletisim">
+  <div class="il-ust">
+    <p class="il-ad gor">Gülnur</p>
+    <p class="il-alt gor">Halı &amp; Perde</p>
   </div>
-  <div>
-    <p><a href="tel:03123320707">0312 332 07 07</a><br><a href="tel:05415702938">0541 570 29 38</a></p>
-    <p>Pzt–Cmt 09:00–19:00 · Pazar kapalı</p>
+  <div class="il-izgara">
+    <div class="gor"><h3>Adres</h3><p>Özevler Mah. İvedik Cad. No: 151/A<br>Demetevler / Yenimahalle<br>Ankara</p>
+      <a class="ok" href="https://www.google.com/maps/search/?api=1&query=G%C3%BClnur+Hal%C4%B1+Perde+%C4%B0vedik+Cad.+151%2FA+Demetevler+Ankara" target="_blank" rel="noopener">Yol tarifi</a></div>
+    <div class="gor"><h3>Telefon</h3><p><a href="tel:+903123320707">0312 332 07 07</a><br><a href="tel:+905423422466">0542 342 24 66</a></p></div>
+    <div class="gor"><h3>WhatsApp</h3><p><a href="https://wa.me/905415702938" target="_blank" rel="noopener">0541 570 29 38</a></p></div>
+    <div class="gor"><h3>Instagram</h3><p><a href="https://www.instagram.com/gulnur_avm/" target="_blank" rel="noopener">@gulnur_avm</a></p></div>
   </div>
-  <div>
-    <p><a href="https://www.instagram.com/gulnur_avm/" target="_blank" rel="noopener">Instagram</a> · <a href="https://goo.gl/maps/wRb87rKJgzU6FyGb6" target="_blank" rel="noopener">Yol tarifi</a></p>
-    <p><a href="mailto:info@gulnurhaliperde.com">info@gulnurhaliperde.com</a></p>
-  </div>
+  <p class="il-son">© Gülnur Halı &amp; Perde · Demetevler, Ankara</p>
 </footer>
 
-<script src="vendor/qrcode.js"></script>
-<script type="module" src="perde.js"></script>
-<script type="module" src="uygulama.js"></script>
+<!-- Halı penceresi -->
+<div class="detay" id="detay" role="dialog" aria-modal="true" aria-labelledby="d-ad" hidden>
+  <div class="d-perde" id="d-kapat-arka"></div>
+  <div class="d-panel">
+    <button class="d-kapat" id="d-kapat" type="button" aria-label="Kapat"><span></span><span></span></button>
+    <div class="d-sahne">
+      <model-viewer id="d-mv"
+        ar ar-modes="scene-viewer webxr quick-look" ar-placement="floor" ar-scale="fixed"
+        camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1200" rotation-per-second="10deg"
+        camera-orbit="25deg 60deg 85%" field-of-view="27deg" min-camera-orbit="auto 10deg auto" max-camera-orbit="auto 88deg auto"
+        shadow-intensity="1.1" shadow-softness="0.85" exposure="1.05" environment-image="neutral"
+        interaction-prompt="none" loading="eager" hidden>
+        <button slot="ar-button" hidden></button>
+      </model-viewer>
+      <div class="d-gorsel" id="d-gorsel"><img id="d-img" alt=""></div>
+      <div class="d-gecis" role="tablist" aria-label="Görünüm" id="d-gecis">
+        <button type="button" data-g="gorsel" class="secili">Görsel</button>
+        <button type="button" data-g="3d">3D</button>
+      </div>
+    </div>
+    <div class="d-bilgi">
+      <p class="etiket" id="d-marka"></p>
+      <h3 id="d-ad"></h3>
+      <p class="d-aciklama" id="d-aciklama"></p>
+      <p class="d-baslik">Ölçü (cm)</p>
+      <div class="d-olculer" id="d-olculer"></div>
+      <p class="d-durum" id="d-durum"></p>
+      <div class="d-dugmeler">
+        <button type="button" class="dugme" id="d-ar">Odamda gör</button>
+        <a class="dugme-cizgi" id="d-wa" target="_blank" rel="noopener">Bu halıyı sor</a>
+      </div>
+      <div class="d-qr" id="d-qr" hidden><div id="d-qr-kod"></div><p>Telefonunuzla okutun; bu halı telefonda açılır, «Odamda gör»e basın.</p></div>
+      <p class="d-kaynak" id="d-kaynak"></p>
+    </div>
+  </div>
+</div>
+
+<!-- Perde penceresi -->
+<div class="detay" id="pdetay" role="dialog" aria-modal="true" aria-labelledby="pd-ad" hidden>
+  <div class="d-perde" id="pd-kapat-arka"></div>
+  <div class="d-panel">
+    <button class="d-kapat" id="pd-kapat" type="button" aria-label="Kapat"><span></span><span></span></button>
+    <div class="d-sahne pd-sahne">
+      <model-viewer id="pd-mv"
+        ar ar-modes="webxr scene-viewer quick-look" ar-placement="wall" ar-scale="fixed"
+        camera-controls touch-action="pan-y" camera-orbit="14deg 86deg 6.2m" field-of-view="28deg"
+        min-camera-orbit="-70deg 45deg 0.6m" max-camera-orbit="70deg 110deg 8m" min-field-of-view="18deg"
+        shadow-intensity="0.8" shadow-softness="1" exposure="1.05" environment-image="neutral"
+        interaction-prompt="none" loading="eager" hidden>
+        <button slot="ar-button" hidden></button>
+      </model-viewer>
+      <div class="d-gorsel" id="pd-gorsel"><img id="pd-img" alt=""></div>
+      <div class="d-gecis" role="tablist" aria-label="Görünüm" id="pd-gecis">
+        <button type="button" data-g="gorsel" class="secili">Görsel</button>
+        <button type="button" data-g="3d">3D</button>
+      </div>
+      <p class="pd-ornek" id="pd-ornek" hidden>Örnek renk · kumaş mağazada seçilir</p>
+    </div>
+    <div class="d-bilgi">
+      <p class="etiket" id="pd-grup"></p>
+      <h3 id="pd-ad"></h3>
+      <p class="d-aciklama" id="pd-aciklama"></p>
+      <div id="pd-olcu-kutu">
+        <p class="d-baslik">En (cm)</p>
+        <div class="d-olculer" id="pd-enler"></div>
+        <p class="d-baslik">Boy (cm)</p>
+        <div class="d-olculer" id="pd-boylar"></div>
+      </div>
+      <div id="pd-renk-kutu" hidden>
+        <p class="d-baslik">Renk · <span class="pd-renk-ad" id="pd-renk-ad"></span></p>
+        <div class="pd-renkler" id="pd-renkler" role="group" aria-label="Kumaş rengi"></div>
+      </div>
+      <p class="d-durum" id="pd-durum"></p>
+      <div class="d-dugmeler">
+        <button type="button" class="dugme" id="pd-ar">Odamda gör</button>
+        <a class="dugme-cizgi" id="pd-wa" target="_blank" rel="noopener">Bu perdeyi sor</a>
+      </div>
+      <div class="d-qr" id="pd-qr" hidden><div id="pd-qr-kod"></div><p>Telefonunuzla okutun; bu perde seçtiğiniz ölçüyle telefonda açılır, «Odamda gör»e basın.</p></div>
+      <p class="d-kaynak" id="pd-kaynak">Görsel: Gülnur Halı &amp; Perde'nin önceki sitesi. 3D model ölçüye göre hazırlanmış örnektir.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Mağaza fotoğrafı penceresi -->
+<div class="detay isik" id="isik" role="dialog" aria-modal="true" aria-labelledby="isik-yazi" hidden>
+  <div class="d-perde" id="isik-arka"></div>
+  <figure class="isik-panel">
+    <button class="d-kapat" id="isik-kapat" type="button" aria-label="Kapat"><span></span><span></span></button>
+    <img id="isik-img" alt="">
+    <figcaption id="isik-yazi"></figcaption>
+  </figure>
+</div>
+
+<noscript><p style="padding:2rem;text-align:center">Siteyi görmek için JavaScript'i açın.</p></noscript>
 </body>
 </html>
