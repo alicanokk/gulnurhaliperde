@@ -41,6 +41,31 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+/* Tema: sayfa çizilmeden uygulanır, yanlış modda parlama olmaz. Seçim localStorage'da; seçim yoksa cihaz ayarına uyar. */
+(function () {
+  var A = "gulnur-tema", d = document.documentElement, m = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
+  function oku() { try { return localStorage.getItem(A); } catch (e) { return null; } }
+  function uygula(t) {
+    d.setAttribute("data-tema", t);
+    var b = document.getElementById("tema-dugme");
+    if (b) b.setAttribute("aria-label", t === "koyu" ? "Aydınlık moda geç" : "Koyu moda geç");
+  }
+  var s = oku();
+  uygula(s === "koyu" || s === "acik" ? s : (m && m.matches ? "koyu" : "acik"));
+  if (m && m.addEventListener) m.addEventListener("change", function (e) { var x = oku(); if (x !== "koyu" && x !== "acik") uygula(e.matches ? "koyu" : "acik"); });
+  document.addEventListener("DOMContentLoaded", function () {
+    var b = document.getElementById("tema-dugme");
+    if (!b) return;
+    uygula(d.getAttribute("data-tema"));
+    b.addEventListener("click", function () {
+      var t = d.getAttribute("data-tema") === "koyu" ? "acik" : "koyu";
+      try { localStorage.setItem(A, t); } catch (e) {}
+      uygula(t);
+    });
+  });
+})();
+</script>
 <link rel="stylesheet" href="stil.css">
 <script type="module" src="vendor/model-viewer.min.js"></script>
 <script src="vendor/qrcode.js" defer></script>
@@ -72,6 +97,10 @@
     <a href="#iletisim">İletişim</a>
   </nav>
   <a class="ust-wa" href="https://wa.me/905415702938" target="_blank" rel="noopener">WhatsApp</a>
+  <button class="tema-dugme" id="tema-dugme" type="button" aria-label="Koyu moda geç">
+    <svg class="tema-ay" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+    <svg class="tema-gunes" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+  </button>
   <button class="menu-ac" id="menu-ac" type="button" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span></button>
 </header>
 
@@ -139,7 +168,7 @@
     </div>
     <div class="odamda-sahne gor">
       <model-viewer id="odamda-mv"
-        ar ar-modes="scene-viewer webxr quick-look" ar-placement="floor" ar-scale="fixed"
+        ar ar-modes="webxr scene-viewer quick-look" ar-placement="floor" ar-scale="fixed"
         camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="800" rotation-per-second="10deg"
         camera-orbit="30deg 62deg 85%" field-of-view="26deg" min-camera-orbit="auto 10deg auto" max-camera-orbit="auto 85deg auto"
         shadow-intensity="1.2" shadow-softness="0.9" exposure="1.05" environment-image="neutral"
@@ -242,7 +271,7 @@
     <button class="d-kapat" id="d-kapat" type="button" aria-label="Kapat"><span></span><span></span></button>
     <div class="d-sahne">
       <model-viewer id="d-mv"
-        ar ar-modes="scene-viewer webxr quick-look" ar-placement="floor" ar-scale="fixed"
+        ar ar-modes="webxr scene-viewer quick-look" ar-placement="floor" ar-scale="fixed"
         camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1200" rotation-per-second="10deg"
         camera-orbit="25deg 60deg 85%" field-of-view="27deg" min-camera-orbit="auto 10deg auto" max-camera-orbit="auto 88deg auto"
         shadow-intensity="1.1" shadow-softness="0.85" exposure="1.05" environment-image="neutral"
