@@ -159,7 +159,7 @@ function ciz(n) {
 
 /* ---------------- Halı penceresi ---------------- */
 const detay = $("#detay"), dmv = $("#d-mv");
-let secili = null, seciliOlcu = null, gorunum = "gorsel", yerelAdres = null;
+let secili = null, seciliOlcu = null, gorunum = "gorsel", yerelAdres = null, elleGorsel = false;
 
 function detayAc(h) {
   secili = h;
@@ -193,8 +193,15 @@ function olcuSec(o, ilk = false) {
   if (!olculu(o)) $("#d-durum").textContent = "Bu halının ölçüleri katalogda yazmıyor; ölçü için mağazaya sorun.";
   else if (var3d) $("#d-durum").textContent = `${o.yaklasik ? "Yaklaşık " : ""}${o.en} × ${o.boy} cm · 3D ve «Odamda gör» hazır.`;
   else $("#d-durum").textContent = `${o.en} × ${o.boy} cm için 3D model yok; görsel gösteriliyor.`;
-  if (var3d) { dmv.src = kok(o.glb); dmv.setAttribute("ios-src", kok(o.usdz)); }
-  gorunumSec(var3d && !ilk ? gorunum : (var3d && !telefon ? "3d" : "gorsel"));
+  if (var3d) {
+    const yeni = kok(o.glb);
+    // aynı model yeniden verilirse «load» gelmez; yükleniyor durumu yalnız kaynak değişince
+    if (dmv.getAttribute("src") !== yeni) { $(".d-sahne").classList.add("yukleniyor"); dmv.src = yeni; }
+    dmv.setAttribute("ios-src", kok(o.usdz));
+  }
+  // halı açılınca 3D modeli varsa doğrudan 3D (telefonda da); ölçü değişince kullanıcının seçimi korunur
+  if (ilk) elleGorsel = false;
+  gorunumSec(var3d && !elleGorsel ? "3d" : "gorsel");
 }
 
 function gorunumSec(g) {
@@ -203,7 +210,10 @@ function gorunumSec(g) {
   dmv.hidden = g !== "3d"; $("#d-gorsel").hidden = g === "3d";
   $$("#d-gecis button").forEach((b) => b.classList.toggle("secili", b.dataset.g === g));
 }
-$$("#d-gecis button").forEach((b) => b.addEventListener("click", () => gorunumSec(b.dataset.g)));
+$$("#d-gecis button").forEach((b) => b.addEventListener("click", () => { elleGorsel = b.dataset.g === "gorsel"; gorunumSec(b.dataset.g); }));
+dmv.addEventListener("load", () => $(".d-sahne").classList.remove("yukleniyor"));
+// model açılamazsa boş kutu kalmasın: fotoğrafa dön
+dmv.addEventListener("error", () => { $(".d-sahne").classList.remove("yukleniyor"); gorunumSec("gorsel"); });
 
 function detayKapat() {
   detay.hidden = true; document.documentElement.style.overflow = "";

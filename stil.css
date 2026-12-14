@@ -278,6 +278,10 @@ section { position: relative; }
 .d-sahne model-viewer { position: absolute; inset: 0; width: 100%; height: 100%; --poster-color: transparent; }
 .d-gorsel { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 6%; }
 .d-gorsel img { max-width: 100%; max-height: 100%; object-fit: contain; box-shadow: 0 24px 40px -24px rgba(40, 30, 20, .55); }
+/* 3D yüklenirken boş kutu yerine dönen halka */
+.d-sahne.yukleniyor:has(model-viewer:not([hidden]))::after { content: ""; position: absolute; left: 50%; top: 50%; width: 34px; height: 34px; margin: -17px 0 0 -17px; border: 2px solid var(--cizgi); border-top-color: var(--murekkep); border-radius: 50%; animation: d-don .9s linear infinite; pointer-events: none; }
+@keyframes d-don { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .d-sahne.yukleniyor:has(model-viewer:not([hidden]))::after { animation-duration: 2.4s; } }
 .d-gecis { position: absolute; left: 18px; top: 18px; display: flex; border: 1px solid var(--cizgi); background: rgba(250, 248, 244, .8); }
 .d-gecis button { padding: 9px 16px; font: 600 10.5px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--gri); }
 .d-gecis button.secili { background: var(--murekkep); color: var(--kagit); }
@@ -351,3 +355,63 @@ section { position: relative; }
   .acilis-gir .cizgi { width: 28px; }
 }
 .odamda .buyuk { font-size: clamp(40px, 4.8vw, 78px); }
+
+/* ---------------- Tema düğmesi (güneş / ay) ---------------- */
+.tema-dugme { flex: none; width: 40px; height: 40px; display: grid; place-items: center; margin-left: -14px; margin-right: -10px; }
+.tema-dugme svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linecap: round; }
+.tema-dugme .tema-gunes { display: none; }
+@media (max-width: 900px) {
+  .tema-dugme { margin-left: auto; margin-right: 0; z-index: 2; }
+  .tema-dugme + .menu-ac { margin-left: -16px; }
+}
+
+/* ---------------- Koyu mod ----------------
+   Aynı tasarım dili: fildişi → sıcak koyu kahve/antrasit, mürekkep → fildişi yazı.
+   «Odamda gör» ve iletişim zaten gece renginde; koyu modda sayfadan bir ton daha koyu kalırlar.
+   Fotoğraflara (halı, perde, mağaza) filtre uygulanmaz. */
+:root[data-tema="koyu"] {
+  color-scheme: dark;
+  --fil: #1b1815;
+  --fil-2: #28231e;
+  --kagit: #221e1a;
+  --murekkep: #ede6da;
+  --gri: #aba192;
+  --cizgi: rgba(237, 230, 218, .15);
+}
+[data-tema="koyu"] .tema-dugme .tema-ay { display: none; }
+[data-tema="koyu"] .tema-dugme .tema-gunes { display: block; }
+[data-tema="koyu"] .ust.dolu { background: rgba(27, 24, 21, .86); }
+[data-tema="koyu"] .buyuk em { color: #cbb894; }
+[data-tema="koyu"] .dugme:hover { box-shadow: 0 10px 22px -12px rgba(0, 0, 0, .9); }
+[data-tema="koyu"] .t-metin, [data-tema="koyu"] .p-magaza > p { color: #d6cdbf; }
+/* halılar: süzgeç, marka sekmeleri, açılır liste */
+[data-tema="koyu"] .suzgec { background: rgba(34, 30, 26, .92); }
+[data-tema="koyu"] .markalar button { color: #b0a696; }
+[data-tema="koyu"] .markalar button[aria-selected="true"] { color: var(--murekkep); }
+[data-tema="koyu"] .secici select option { background: var(--kagit); color: var(--murekkep); }
+/* «zemin»: açık fayans yerine koyu taş zemin; halı fotoğrafı aynen */
+[data-tema="koyu"] .hali-yer { background:
+    linear-gradient(rgba(237, 230, 218, .05) 1px, transparent 1px) 0 0 / 50% 50%,
+    linear-gradient(90deg, rgba(237, 230, 218, .05) 1px, transparent 1px) 0 0 / 50% 50%,
+    radial-gradient(120% 90% at 50% 10%, #2e2924 0%, #24201b 60%, #1d1a16 100%); }
+[data-tema="koyu"] .hali-yer::after { background: radial-gradient(70% 50% at 50% 0%, rgba(255, 240, 215, .06), transparent 70%); }
+[data-tema="koyu"] .hali-govde img { background: #3a342c; box-shadow: 0 1px 0 rgba(0, 0, 0, .2), 0 18px 22px -14px rgba(0, 0, 0, .8), 0 40px 60px -30px rgba(0, 0, 0, .6); }
+[data-tema="koyu"] .hali.gorselsiz .hali-govde { background: repeating-linear-gradient(45deg, #2c2722 0 8px, #322c26 8px 16px); }
+/* perde bölümü */
+[data-tema="koyu"] .perde { background: linear-gradient(180deg, #2a251f 0, var(--fil) 34vh); }
+[data-tema="koyu"] .ms-liste { scrollbar-color: rgba(237, 230, 218, .25) transparent; }
+[data-tema="koyu"] .pd-renkler button { box-shadow: inset 0 0 0 1px rgba(237, 230, 218, .22); }
+[data-tema="koyu"] .pd-renkler button[aria-pressed="true"] { box-shadow: inset 0 0 0 1px rgba(237, 230, 218, .22), 0 0 0 2px var(--kagit), 0 0 0 3px var(--sampanya); }
+[data-tema="koyu"] .pkart-renkler i { box-shadow: inset 0 0 0 1px rgba(237, 230, 218, .22); }
+/* pencereler: halı/perde sahnesi, görünüm seçici, 3D arka planı */
+[data-tema="koyu"] .d-sahne { background: radial-gradient(70% 60% at 50% 40%, #2e2924, #1d1a16); }
+[data-tema="koyu"] .d-gorsel img { box-shadow: 0 24px 40px -24px rgba(0, 0, 0, .85); }
+[data-tema="koyu"] .d-gecis { background: rgba(34, 30, 26, .8); }
+[data-tema="koyu"] .d-gecis button:not(.secili) { color: #b0a696; }
+[data-tema="koyu"] .d-kaynak { color: #978d80; }
+[data-tema="koyu"] .pd-ornek { background: rgba(34, 30, 26, .85); }
+[data-tema="koyu"] .pd-sahne model-viewer { background: linear-gradient(180deg, #2e2924 0%, #1f1c18 100%); }
+/* koyu iplikli tül (tul-03) her iki modda açık zeminde okunur; açık renk tüller zaten gri zeminde */
+[data-tema="koyu"] .pd-sahne model-viewer[data-zemin="acik"] { background: linear-gradient(180deg, #f6f3ee 0%, #ece7df 100%); }
+[data-tema="koyu"] .pd-sahne model-viewer[data-zemin="koyu"] { background: linear-gradient(180deg, #5d5a56 0%, #46433f 100%); }
+[data-tema="koyu"] model-viewer { --progress-bar-color: rgba(237, 230, 218, .45); }
