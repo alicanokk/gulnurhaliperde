@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sayfa bulunamadı · Gülnur Halı &amp; Perde</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 fill=%22%230d0c0b%22/%3E%3Ctext x=%2232%22 y=%2246%22 font-family=%22Georgia,serif%22 font-size=%2240%22 fill=%22%23d6bf95%22 text-anchor=%22middle%22%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+/* Ana sayfadaki tema seçimi burada da geçerli (aynı localStorage anahtarı). */
+(function () {
+  var d = document.documentElement, s = null;
+  try { s = localStorage.getItem("gulnur-tema"); } catch (e) {}
+  d.setAttribute("data-tema", s === "koyu" || s === "acik" ? s : (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "koyu" : "acik"));
+})();
+</script>
+<link rel="stylesheet" href="/stil.css?v=2026-12-14c">
+<style>
+.bulunamadi { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding: 96px var(--kenar); max-width: 1100px; }
+.bulunamadi .aciklama { margin-top: 28px; }
+.bulunamadi .dugmeler { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
+.bulunamadi .logo { position: absolute; top: 24px; left: var(--kenar); }
+</style>
+</head>
+<body>
+<main class="bulunamadi">
+  <a class="logo" href="/" aria-label="Gülnur Halı &amp; Perde, ana sayfa">Gülnur<small>Halı &amp; Perde</small></a>
+  <p class="etiket">404</p>
+  <h1 class="buyuk">Bu sayfa<br><em>bulunamadı.</em></h1>
+  <p class="aciklama">Aradığınız sayfa taşınmış ya da hiç olmamış olabilir. Halılar ve perdeler ana sayfada.</p>
+  <div class="dugmeler">
+    <a class="dugme" href="/">Ana sayfaya dön</a>
+    <a class="dugme-cizgi" href="tel:+903123320707">0312 332 07 07</a>
+  </div>
+</main>
+</body>
+</html>
