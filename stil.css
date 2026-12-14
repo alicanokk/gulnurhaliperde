@@ -260,6 +260,11 @@ section { position: relative; }
 .il-izgara p { font-size: 15px; line-height: 1.7; }
 .il-izgara a { text-decoration: none; }
 .ok { display: inline-block; margin-top: 12px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; border-bottom: 1px solid currentColor; padding-bottom: 3px; }
+/* dokunma alanı ≥40 px: görünmez genişletme, yerleşim ve görünüş değişmez */
+.il-izgara a, .ok { position: relative; }
+.il-izgara a::after, .ok::after { content: ""; position: absolute; inset: -9px -6px; }
+/* alt alta iki telefon: dokunma alanları birbirinin üstüne binmesin (satır aralığı 25,5 px) */
+.il-izgara p a[href^="tel:"]::after { inset: -2px -6px; }
 .il-son { margin-top: 70px; font-size: 11.5px; color: #6f685e; letter-spacing: .06em; }
 
 /* ---------------- Halı penceresi ---------------- */
