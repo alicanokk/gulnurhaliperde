@@ -80,6 +80,11 @@ const uc = (h) => h.olculer.some((o) => o.glb);
 const olculu = (o) => o && o.en && o.boy;
 // Katalogda bazı adlar «Bubble BUBBLE Antrasit» gibi tekrarlı; ekranda tek yazılır (veri değişmez).
 const adi = (h) => h.ad.replace(/^(\S+)\s+\1(?=\s|$)/i, "$1");
+// Görsel alt metni: marka + ad («Aris Halı Retro 7100 Kiremit»); «halı» sözcüğü yoksa sona eklenir. Mağaza halılarında marka yazılmaz.
+const haliAlt = (h) => {
+  const t = [h.marka && h.marka !== "Mağazadan" ? h.marka : "", adi(h)].filter(Boolean).join(" ");
+  return t.toLocaleLowerCase("tr").includes("halı") ? t : `${t} halı`;
+};
 
 async function katalogYukle() {
   try { KAT = await fetch("katalog/halilar.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }); }
@@ -136,7 +141,7 @@ function ciz(n) {
     b.type = "button"; b.className = "hali gor"; b.dataset.id = h.id;
     b.style.transitionDelay = `${(i % 4) * 70}ms`;
     const kol = KAT.koleksiyonlar.find((k) => k.id === h.koleksiyon);
-    b.innerHTML = `<div class="hali-yer"><div class="hali-govde"><img alt="${adi(h).replace(/"/g, "&quot;")} halı" loading="lazy" decoding="async" src="${kok(h.gorsel)}"></div></div>
+    b.innerHTML = `<div class="hali-yer"><div class="hali-govde"><img alt="${haliAlt(h).replace(/"/g, "&quot;")}" loading="lazy" decoding="async" src="${kok(h.gorsel)}"></div></div>
       <div class="hali-bilgi"><span class="hali-ad">${adi(h)}</span>
       <span class="hali-alt"><span>${h.marka}${kol ? " · " + kol.ad : ""}</span>${uc(h) ? '<span class="rozet">3D</span>' : ""}</span></div>`;
     const img = b.querySelector("img");
@@ -168,7 +173,7 @@ function detayAc(h) {
   $("#d-ad").textContent = adi(h);
   $("#d-aciklama").textContent = h.aciklama || "";
   $("#d-kaynak").textContent = h.kaynak_kisa || "";
-  $("#d-img").src = kok(h.gorsel); $("#d-img").alt = `${adi(h)} halı`;
+  $("#d-img").src = kok(h.gorsel); $("#d-img").alt = haliAlt(h);
   const vars = h.olculer.find((o) => o.en === h.varsayilan_olcu?.[0] && o.boy === h.varsayilan_olcu?.[1] && o.glb) || h.olculer.find((o) => o.glb) || h.olculer[0];
   $("#d-olculer").innerHTML = h.olculer.map((o, i) => olculu(o)
     ? `<button type="button" data-i="${i}">${o.yaklasik ? "~" : ""}${o.en} × ${o.boy}${o.glb ? '<span class="uc">3D</span>' : ""}</button>`
@@ -196,7 +201,8 @@ function olcuSec(o, ilk = false) {
   if (var3d) {
     const yeni = kok(o.glb);
     // aynı model yeniden verilirse «load» gelmez; yükleniyor durumu yalnız kaynak değişince
-    if (dmv.getAttribute("src") !== yeni) { $(".d-sahne").classList.add("yukleniyor"); dmv.src = yeni; }
+    // (src özniteliğe yansımaz, getAttribute hep null döner: karşılaştırma özellikle yapılır)
+    if (dmv.src !== yeni) { $(".d-sahne").classList.add("yukleniyor"); dmv.src = yeni; }
     dmv.setAttribute("ios-src", kok(o.usdz));
   }
   // halı açılınca 3D modeli varsa doğrudan 3D (telefonda da); ölçü değişince kullanıcının seçimi korunur

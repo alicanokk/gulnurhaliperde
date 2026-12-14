@@ -83,6 +83,12 @@ section { position: relative; }
 .etiket::before { content: ""; width: 28px; height: 1px; background: currentColor; opacity: .6; }
 .buyuk { font: 400 clamp(42px, 6.4vw, 104px)/.98 var(--serif); letter-spacing: -.01em; }
 .buyuk em { font-style: italic; color: #4a443c; }
+/* SEO başlıkları: etiket satırı h1 ya da h2 içinde; görünüm eski <p class="etiket"> + <h2 class="buyuk"> ile aynı.
+   Uzun etiket dar ekranda iki satıra iner: satır aralığı açılır, eklenen yükseklik kenar boşluğundan düşülür. */
+h1.etiket, .bolum-baslik .etiket { line-height: 1.5; margin-top: -3px; margin-bottom: 23px; align-items: flex-start; }
+h1.etiket::before, .bolum-baslik .etiket::before { flex: none; margin-top: .75em; }
+.bolum-baslik { font-weight: 400; }
+.bolum-baslik .buyuk { display: block; }
 .aciklama { max-width: 520px; color: var(--gri); font-size: 16px; margin-top: 28px; }
 .kucuk-not { font-size: 12.5px; color: var(--gri); }
 .dugme { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 28px; background: var(--murekkep); color: var(--kagit); font: 600 12px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; text-decoration: none; position: relative; overflow: hidden; transition: transform .5s var(--egri); }
@@ -120,7 +126,7 @@ section { position: relative; }
 .bolum-bas { max-width: 1100px; margin-bottom: clamp(44px, 7vh, 80px); }
 .suzgec { position: sticky; top: 64px; z-index: 5; background: rgba(250, 248, 244, .92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: 14px 0; margin: 0 calc(var(--kenar) * -1) 34px; padding-left: var(--kenar); padding-right: var(--kenar); border-bottom: 1px solid var(--cizgi); }
 .markalar { display: flex; gap: 6px 28px; flex-wrap: wrap; }
-.markalar button { font: 400 clamp(22px, 2.3vw, 30px)/1.2 var(--serif); color: #9b9387; position: relative; padding: 4px 0; transition: color .5s; }
+.markalar button { font: 400 clamp(22px, 2.3vw, 30px)/1.2 var(--serif); color: #6d665c; position: relative; padding: 4px 0; transition: color .5s; }
 .markalar button sup { font: 500 10px/1 var(--sans); margin-left: 4px; letter-spacing: .05em; }
 .markalar button::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--murekkep); transform: scaleX(0); transform-origin: left; transition: transform .6s var(--egri); }
 .markalar button[aria-selected="true"] { color: var(--murekkep); }
